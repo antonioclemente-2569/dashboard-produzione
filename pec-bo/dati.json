@@ -1,6 +1,6 @@
 {
  "giorno": "2026-11-30",
- "aggiornato": "15:22",
+ "aggiornato": "16:21",
  "pec": [
   {
    "id": "1a21df95be6049ed",
@@ -301,6 +301,18 @@
    "inviato": "Nessun allegato: l'azienda risponde che domani in mattinata invierà quanto richiesto.",
    "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 25/11/2026, sollecito 30/11/2026, rientro CDS vuoto.",
    "da_decidere": "Nessuna azione: attendere il certificato di stipendio previsto per il 01/12/2026."
+  },
+  {
+   "id": "1a22cff3b54de890",
+   "data_invio": "2026-11-30T15:07:33Z",
+   "ricevuta": "30/11/2026 ore 15:08",
+   "azienda": "GIERRE CONTACT CALL CENTER S.R.L.",
+   "mittente": "gierrecontactcallcentersrl@pec.it",
+   "rif": "Pratica CRM 12x6600896",
+   "oggetto": "Re:CERTIFICATO DI STIPENDIO vs dipendente [cliente]",
+   "inviato": "Nessun certificato: l'azienda dichiara un rapporto di collaborazione (non subordinato), allega una comunicazione UNILAV di proroga e rimanda ogni richiesta all'interessata.",
+   "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 29/11/2026, nessun rientro registrato.",
+   "da_decidere": "Valutare se la pratica è lavorabile (rapporto non subordinato, a termine) o va archiviata, ricontattando il cliente; eventuale riscontro all'azienda."
   }
  ]
 }

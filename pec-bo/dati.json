@@ -1,6 +1,6 @@
 {
  "giorno": "2026-11-30",
- "aggiornato": "12:22",
+ "aggiornato": "13:22",
  "pec": [
   {
    "id": "1a21df95be6049ed",
@@ -217,6 +217,30 @@
    "inviato": "Solo una ricevuta automatica di avvenuta protocollazione, senza testo e senza PDF; non è un certificato di stipendio.",
    "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 16/11/2026; PEC senza nominativo, pratica individuata per azienda.",
    "da_decidere": "Nulla di urgente: richiesta protocollata dall'azienda, restare in attesa del CDS ed eventualmente sollecitare."
+  },
+  {
+   "id": "1a22c5a4804faeb1",
+   "data_invio": "2026-11-30T12:07:24Z",
+   "ricevuta": "30/11/2026 ore 12:12",
+   "azienda": "SP Group Srl",
+   "mittente": "spgroupsrl@arubapec.it",
+   "rif": "Contratto 258460",
+   "oggetto": "Re:Finanziamento 258460 [cliente]",
+   "inviato": "Solo testo, nessun PDF: comunica la cessazione del rapporto di lavoro al 15/11/2026 e chiede conteggio estintivo aggiornato e istruzioni per la gestione del TFR.",
+   "stato_crm": "Liquidata Stato 60 / Perfezionata; CDS rientrato il 18/11/2024, benestare rientrato il 22/11/2024.",
+   "da_decidere": "Richiedere a Cofidis il conteggio estintivo aggiornato, inviare all'azienda le istruzioni per la trattenuta sul TFR e attivare la gestione cessazione rapporto/assicurazione impiego."
+  },
+  {
+   "id": "1a22c5a6a52ea9ae",
+   "data_invio": "2026-11-30T12:07:32Z",
+   "ricevuta": "30/11/2026 ore 12:10",
+   "azienda": "SALERNO PULITA S.P.A.",
+   "mittente": "amministrazione@pec.salernopulita.it",
+   "rif": "Pratica CRM 12x6525554",
+   "oggetto": "Ricevuta di Avvenuta protocollazione",
+   "inviato": "Nuova ricevuta automatica di avvenuta protocollazione, senza testo e senza PDF; probabilmente riferita al sollecito CDS del 29/11/2026.",
+   "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 16/11/2026, sollecito 29/11/2026; PEC senza nominativo, pratica individuata per azienda.",
+   "da_decidere": "Nessuna azione sul CRM: attendere il certificato compilato ed eventualmente risollecitare; verificare l'abbinamento alla pratica."
   }
  ]
 }

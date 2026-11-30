@@ -1,6 +1,6 @@
 {
  "giorno": "2026-11-30",
- "aggiornato": "09:21",
+ "aggiornato": "10:21",
  "pec": [
   {
    "id": "1a21df95be6049ed",
@@ -97,6 +97,54 @@
    "inviato": "Risposta al sollecito del 29/11 senza PDF: l'azienda sta reperendo la documentazione e invierà il certificato di stipendio appena pronto.",
    "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 25/11/2026, rientro CDS non registrato.",
    "da_decidere": "Nessun rientro registrato: valutare se attendere l'invio o fissare un nuovo sollecito/avvisare il cliente sui tempi."
+  },
+  {
+   "id": "1a22bb531ae22ed4",
+   "data_invio": "2026-11-30T09:07:04Z",
+   "ricevuta": "30/11/2026 ore 09:57",
+   "azienda": "Coop Lombardia s.c. - Ufficio Paghe",
+   "mittente": "amministrazionepersonale@pec.lombardia.coop.it",
+   "rif": "Pratica CRM 12x6583855",
+   "oggetto": "CERTIFICATO DI STIPENDIO vs dipendente [cliente]",
+   "inviato": "Nessun certificato: l'azienda non rilascia CDS/dichiarazioni di servizio (dati da ricavare dai cedolini) e non accetta in nessun caso deleghe di pagamento.",
+   "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 27/11/2026, nessun rientro registrato.",
+   "da_decidere": "Valutare se procedere con le buste paga del cliente al posto del CDS (contattando il cliente), tenendo presente che la delega non è accettata."
+  },
+  {
+   "id": "1a22bb53a1f524a8",
+   "data_invio": "2026-11-30T09:07:07Z",
+   "ricevuta": "30/11/2026 ore 09:09",
+   "azienda": "Cooperativa Sociale Mondo Nuovo",
+   "mittente": "mondonuovo@gigapec.it",
+   "rif": "Contratto 292375",
+   "oggetto": "Re:Sollecito urgente rilascio atto di benestare – Pratica 292375 [cliente]",
+   "inviato": "Risposta al sollecito con allegato un atto di benestare in PDF, indicando che era già stato inviato il 28/11/2026.",
+   "stato_crm": "Liquidata Stato 60 / Richiesta Liquidazione; data benestare già valorizzata (30/11/2026), PEC del 28/11 già lavorata.",
+   "da_decidere": "Probabile reinvio dello stesso benestare: verificare che sia agli atti, eventualmente archiviare il PDF e fermare i solleciti automatici."
+  },
+  {
+   "id": "1a22bb54542132b1",
+   "data_invio": "2026-11-30T09:07:09Z",
+   "ricevuta": "30/11/2026 ore 09:33",
+   "azienda": "MIGROSS",
+   "mittente": "personale.migross@legalmail.it",
+   "rif": "Pratica CRM 12x6597546",
+   "oggetto": "Certificato stipendio [cliente]",
+   "inviato": "PEC inoltrata con oggetto 'Certificato stipendio' ma senza PDF dell'azienda leggibile tra gli allegati; testo dell'azienda non leggibile.",
+   "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 30/11/2026, nessun rientro registrato.",
+   "da_decidere": "Aprire la PEC e verificare se contiene il certificato compilato: se sì, registrare il rientro CDS e allegare il PDF alla pratica."
+  },
+  {
+   "id": "1a22bb54f9badf5c",
+   "data_invio": "2026-11-30T09:07:12Z",
+   "ricevuta": "30/11/2026 ore 09:25",
+   "azienda": "Dess-Art",
+   "mittente": "dessart@pec.dess-art.it",
+   "rif": "Pratica CRM 12x6568153",
+   "oggetto": "R: [cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Nessun certificato: l'azienda comunica che il dipendente ha dichiarato di aver disdetto la richiesta e chiede di non inviare più solleciti.",
+   "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 25/11/2026, nessun rientro registrato.",
+   "da_decidere": "Verificare con il cliente la rinuncia e, se confermata, archiviare la pratica e bloccare i solleciti CDS."
   }
  ]
 }

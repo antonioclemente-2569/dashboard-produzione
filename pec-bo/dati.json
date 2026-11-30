@@ -1,6 +1,6 @@
 {
  "giorno": "2026-11-30",
- "aggiornato": "10:21",
+ "aggiornato": "11:21",
  "pec": [
   {
    "id": "1a21df95be6049ed",
@@ -145,6 +145,54 @@
    "inviato": "Nessun certificato: l'azienda comunica che il dipendente ha dichiarato di aver disdetto la richiesta e chiede di non inviare più solleciti.",
    "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 25/11/2026, nessun rientro registrato.",
    "da_decidere": "Verificare con il cliente la rinuncia e, se confermata, archiviare la pratica e bloccare i solleciti CDS."
+  },
+  {
+   "id": "1a22bec8234967c6",
+   "data_invio": "2026-11-30T10:07:30Z",
+   "ricevuta": "30/11/2026 ore 10:38",
+   "azienda": "Ediliziacrobatica spa",
+   "mittente": "ediliziacrobaticaspa@pec.it",
+   "rif": "Contratto 292185",
+   "oggetto": "Finanziamento 292185 [cliente] Cessione del Quinto dello Stipendio",
+   "inviato": "Invia l'atto di benestare relativo alla pratica con allegato un atto di benestare in PDF.",
+   "stato_crm": "Liquidata Stato 60 / Richiesta Liquidazione; data benestare già valorizzata al 30/11/2026, nessuna registrazione automatica.",
+   "da_decidere": "Verificare se il benestare è già caricato sulla pratica (cartella BEN); se manca, allegare il PDF dalla PEC."
+  },
+  {
+   "id": "1a22beca1126bfa2",
+   "data_invio": "2026-11-30T10:07:37Z",
+   "ricevuta": "30/11/2026 ore 10:39",
+   "azienda": "Istituto scolastico",
+   "mittente": "czic856002@pec.istruzione.it",
+   "rif": "Contratto 292445",
+   "oggetto": "INVIO ALLEGATO B corretto- DIPENDENTI [cliente]",
+   "inviato": "PEC senza testo con allegato un Allegato B corretto in PDF; non è un certificato di stipendio né un benestare.",
+   "stato_crm": "In Lavorazione Stato 5 / Salvataggio Parziale; CDS già rientrato il 26/11/2026.",
+   "da_decidere": "Verificare l'Allegato B corretto e caricarlo sulla pratica se serve all'istruttoria."
+  },
+  {
+   "id": "1a22becc4c56c6a2",
+   "data_invio": "2026-11-30T10:07:46Z",
+   "ricevuta": "30/11/2026 ore 10:09",
+   "azienda": "Zignago Vetro",
+   "mittente": "zignago.vetro@legalmail.it",
+   "rif": "Pratica CRM 12x6584025",
+   "oggetto": "RE: CERTIFICATO DI STIPENDIO vs dipendente [cliente]",
+   "inviato": "Risposta senza testo proprio con allegata una dichiarazione firmata in PDF; non è chiaro se sia il certificato di stipendio compilato.",
+   "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 26/11/2026, data rientro CDS vuota.",
+   "da_decidere": "Aprire la dichiarazione: se è il CDS (o lo sostituisce) registrare il rientro e caricarla; altrimenti sollecitare il certificato."
+  },
+  {
+   "id": "1a22bece73883c84",
+   "data_invio": "2026-11-30T10:07:55Z",
+   "ricevuta": "30/11/2026 ore 10:20",
+   "azienda": "Meranese Servizi S.p.A. - Ufficio Risorse Umane",
+   "mittente": "meranese.servizi@cert.cna.it",
+   "rif": "Pratica CRM 12x6589615",
+   "oggetto": "R: RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Nessun allegato: l'azienda comunica che non rilascerà alcun certificato di stipendio per ulteriori finanziamenti (altro finanziamento già in decorrenza).",
+   "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 30/11/2026, data rientro CDS vuota; PEC senza nominativo, pratica individuata per azienda.",
+   "da_decidere": "Confermare l'abbinamento alla pratica, informare cliente e Credit Manager e valutare archiviazione o alternativa."
   }
  ]
 }

@@ -1,1 +1,106 @@
-{"aggiornato": "2026-11-30 13:08", "etichetta": "Oggi, 30/11/2026 · aggiornati alle 13:08", "operatori": [{"interno": "202", "operatore": "Marco Firrincieli", "chiamate_dialer": 27, "conversato_dialer_sec": 1369, "chiamate_manuali": 58, "manuali_con_risposta": 20, "conversato_manuali_sec": 1164}, {"interno": "204", "operatore": "Marcel Honla", "chiamate_dialer": 61, "conversato_dialer_sec": 4154, "chiamate_manuali": 16, "manuali_con_risposta": 4, "conversato_manuali_sec": 604}, {"interno": "205", "operatore": "Giovanni Sanglimbene", "chiamate_dialer": 26, "conversato_dialer_sec": 1912, "chiamate_manuali": 61, "manuali_con_risposta": 30, "conversato_manuali_sec": 2584}, {"interno": "206", "operatore": "Letizia Biddeci", "chiamate_dialer": 67, "conversato_dialer_sec": 6629, "chiamate_manuali": 3, "manuali_con_risposta": 2, "conversato_manuali_sec": 542}, {"interno": "208", "operatore": "Ludovica Baciucchi", "chiamate_dialer": 52, "conversato_dialer_sec": 4521, "chiamate_manuali": 6, "manuali_con_risposta": 2, "conversato_manuali_sec": 613}, {"interno": "215", "operatore": "Martina Giannotta", "chiamate_dialer": 47, "conversato_dialer_sec": 3139, "chiamate_manuali": 2, "manuali_con_risposta": 0, "conversato_manuali_sec": 0}, {"interno": "233", "operatore": "Sara Camposano", "chiamate_dialer": 0, "conversato_dialer_sec": 0, "chiamate_manuali": 0, "manuali_con_risposta": 0, "conversato_manuali_sec": 0}], "ore": [{"ora": "09", "conversato_dialer_sec": 5114, "conversato_manuali_sec": 1425}, {"ora": "10", "conversato_dialer_sec": 5007, "conversato_manuali_sec": 1095}, {"ora": "11", "conversato_dialer_sec": 5409, "conversato_manuali_sec": 269}, {"ora": "12", "conversato_dialer_sec": 6194, "conversato_manuali_sec": 2718}]}
+{
+ "aggiornato": "2026-11-30 16:08",
+ "etichetta": "Oggi, 30/11/2026 · aggiornati alle 16:08",
+ "operatori": [
+  {
+   "interno": "202",
+   "operatore": "Marco Firrincieli",
+   "chiamate_dialer": 46,
+   "conversato_dialer_sec": 3004,
+   "chiamate_manuali": 79,
+   "manuali_con_risposta": 29,
+   "conversato_manuali_sec": 1840
+  },
+  {
+   "interno": "204",
+   "operatore": "Marcel Honla",
+   "chiamate_dialer": 87,
+   "conversato_dialer_sec": 6203,
+   "chiamate_manuali": 19,
+   "manuali_con_risposta": 6,
+   "conversato_manuali_sec": 817
+  },
+  {
+   "interno": "205",
+   "operatore": "Giovanni Sanglimbene",
+   "chiamate_dialer": 52,
+   "conversato_dialer_sec": 4541,
+   "chiamate_manuali": 84,
+   "manuali_con_risposta": 40,
+   "conversato_manuali_sec": 3608
+  },
+  {
+   "interno": "206",
+   "operatore": "Letizia Biddeci",
+   "chiamate_dialer": 103,
+   "conversato_dialer_sec": 10292,
+   "chiamate_manuali": 10,
+   "manuali_con_risposta": 3,
+   "conversato_manuali_sec": 546
+  },
+  {
+   "interno": "208",
+   "operatore": "Ludovica Baciucchi",
+   "chiamate_dialer": 84,
+   "conversato_dialer_sec": 7351,
+   "chiamate_manuali": 24,
+   "manuali_con_risposta": 8,
+   "conversato_manuali_sec": 1731
+  },
+  {
+   "interno": "215",
+   "operatore": "Martina Giannotta",
+   "chiamate_dialer": 64,
+   "conversato_dialer_sec": 4181,
+   "chiamate_manuali": 2,
+   "manuali_con_risposta": 0,
+   "conversato_manuali_sec": 0
+  },
+  {
+   "interno": "233",
+   "operatore": "Sara Camposano",
+   "chiamate_dialer": 0,
+   "conversato_dialer_sec": 0,
+   "chiamate_manuali": 0,
+   "manuali_con_risposta": 0,
+   "conversato_manuali_sec": 0
+  }
+ ],
+ "ore": [
+  {
+   "ora": "09",
+   "conversato_dialer_sec": 5114,
+   "conversato_manuali_sec": 1425
+  },
+  {
+   "ora": "10",
+   "conversato_dialer_sec": 5007,
+   "conversato_manuali_sec": 1095
+  },
+  {
+   "ora": "11",
+   "conversato_dialer_sec": 5409,
+   "conversato_manuali_sec": 269
+  },
+  {
+   "ora": "12",
+   "conversato_dialer_sec": 6194,
+   "conversato_manuali_sec": 2718
+  },
+  {
+   "ora": "14",
+   "conversato_dialer_sec": 5813,
+   "conversato_manuali_sec": 2053
+  },
+  {
+   "ora": "15",
+   "conversato_dialer_sec": 8004,
+   "conversato_manuali_sec": 982
+  },
+  {
+   "ora": "16",
+   "conversato_dialer_sec": 31,
+   "conversato_manuali_sec": 0
+  }
+ ]
+}

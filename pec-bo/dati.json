@@ -1,6 +1,6 @@
 {
  "giorno": "2026-11-30",
- "aggiornato": "08:21",
+ "aggiornato": "09:21",
  "pec": [
   {
    "id": "1a21df95be6049ed",
@@ -85,6 +85,18 @@
    "inviato": "Seconda risposta automatica (AutoReply) al sollecito CDS, senza testo né PDF dell'azienda.",
    "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; sollecito 29/11/2026, CDS non rientrato.",
    "da_decidere": "Nulla di urgente: il CDS è ancora da ricevere."
+  },
+  {
+   "id": "1a22b7df502d7a85",
+   "data_invio": "2026-11-30T08:06:44Z",
+   "ricevuta": "30/11/2026 ore 08:27",
+   "azienda": "Scatolificio Ecobox",
+   "mittente": "scatolificioecobox@pec.it",
+   "rif": "Pratica CRM 12x6577351",
+   "oggetto": "R: [cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Risposta al sollecito del 29/11 senza PDF: l'azienda sta reperendo la documentazione e invierà il certificato di stipendio appena pronto.",
+   "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 25/11/2026, rientro CDS non registrato.",
+   "da_decidere": "Nessun rientro registrato: valutare se attendere l'invio o fissare un nuovo sollecito/avvisare il cliente sui tempi."
   }
  ]
 }

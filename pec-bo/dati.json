@@ -1,6 +1,6 @@
 {
  "giorno": "2026-11-30",
- "aggiornato": "14:24",
+ "aggiornato": "15:22",
  "pec": [
   {
    "id": "1a21df95be6049ed",
@@ -253,6 +253,54 @@
    "inviato": "Ennesima risposta automatica (AutoReply) al sollecito CDS, senza testo né PDF dell'azienda: non è un rientro CDS.",
    "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 17/11/2026, sollecito 30/11/2026, nessun rientro registrato.",
    "da_decidere": "Nulla di urgente: attendere il certificato; se non arriva, valutare nuovo sollecito o contatto diretto con l'ufficio cessioni FCA."
+  },
+  {
+   "id": "1a22cca35b6ff3f0",
+   "data_invio": "2026-11-30T14:09:39Z",
+   "ricevuta": "30/11/2026 ore 14:48",
+   "azienda": "SAVIX S.R.L. con socio unico",
+   "mittente": "savix@pec.it",
+   "rif": "Contratto 292383",
+   "oggetto": "Re:Sollecito urgente rilascio atto di benestare – Pratica 292383 [cliente]",
+   "inviato": "Risposta al sollecito benestare con \"in allegato quanto richiesto\" e un atto di benestare in PDF (contenuto non aperto).",
+   "stato_crm": "Deliberata Stato 30, attributo Notificata, data benestare vuota: rientro benestare non registrato in automatico.",
+   "da_decidere": "Verificare il PDF e, se è il benestare firmato senza riserve, registrare a mano il rientro (data benestare e allegato in cartella BEN) e allineare lo stato pratica."
+  },
+  {
+   "id": "1a22cca3f42282e4",
+   "data_invio": "2026-11-30T14:09:41Z",
+   "ricevuta": "30/11/2026 ore 14:23",
+   "azienda": "RTS Alessandria – MEF",
+   "mittente": "rgs.rts.al@pec.mef.gov.it",
+   "rif": "Contratto 291913",
+   "oggetto": "Ricevuta protocollo - Re:Richiesta Integrazione: FINANZIAMENTO 291913 CESSIONE DEL QUINTO DELLO STIPENDIO [cliente]",
+   "inviato": "Solo una ricevuta di protocollazione della nostra risposta alla richiesta di integrazione, senza documenti allegati.",
+   "stato_crm": "Liquidata Stato 60 / Richiesta Liquidazione; data benestare 25/11/2026.",
+   "da_decidere": "Nessuna azione immediata: presa visione e archiviazione della ricevuta di protocollo."
+  },
+  {
+   "id": "1a22cca4791aa06b",
+   "data_invio": "2026-11-30T14:09:43Z",
+   "ricevuta": "30/11/2026 ore 14:40",
+   "azienda": "SALERNO PULITA S.P.A.",
+   "mittente": "amministrazione@pec.salernopulita.it",
+   "rif": "Pratica CRM 12x6525554",
+   "oggetto": "Ricevuta di Avvenuta protocollazione",
+   "inviato": "Solo una ricevuta di avvenuta protocollazione, verosimilmente del sollecito CDS di oggi; nessun certificato allegato.",
+   "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 16/11/2026, sollecito 30/11/2026; PEC senza nominativo, pratica individuata per azienda.",
+   "da_decidere": "Nessuna azione immediata: il CDS resta in attesa; verificare l'abbinamento della ricevuta all'unica pratica aperta dell'azienda."
+  },
+  {
+   "id": "1a22cca52df6a262",
+   "data_invio": "2026-11-30T14:09:46Z",
+   "ricevuta": "30/11/2026 ore 14:10",
+   "azienda": "Scatolificio Ecobox",
+   "mittente": "scatolificioecobox@pec.it",
+   "rif": "Pratica CRM 12x6577351",
+   "oggetto": "R: [cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Nessun allegato: l'azienda risponde che domani in mattinata invierà quanto richiesto.",
+   "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 25/11/2026, sollecito 30/11/2026, rientro CDS vuoto.",
+   "da_decidere": "Nessuna azione: attendere il certificato di stipendio previsto per il 01/12/2026."
   }
  ]
 }

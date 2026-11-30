@@ -1,6 +1,6 @@
 {
  "giorno": "2026-11-30",
- "aggiornato": "16:21",
+ "aggiornato": "17:21",
  "pec": [
   {
    "id": "1a21df95be6049ed",
@@ -313,6 +313,18 @@
    "inviato": "Nessun certificato: l'azienda dichiara un rapporto di collaborazione (non subordinato), allega una comunicazione UNILAV di proroga e rimanda ogni richiesta all'interessata.",
    "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 29/11/2026, nessun rientro registrato.",
    "da_decidere": "Valutare se la pratica è lavorabile (rapporto non subordinato, a termine) o va archiviata, ricontattando il cliente; eventuale riscontro all'azienda."
+  },
+  {
+   "id": "1a22d36a78558ad6",
+   "data_invio": "2026-11-30T16:08:05Z",
+   "ricevuta": "30/11/2026 ore 16:10",
+   "azienda": "SAVIX S.R.L.",
+   "mittente": "savix@pec.it",
+   "rif": "Contratto 292383",
+   "oggetto": "Re:RICHIESTA CONTEGGIO DI ESTINZIONE PRESTITO AZIENDALE [cliente]",
+   "inviato": "Risposta senza PDF alla nostra richiesta del 27/11: comunica il valore di estinzione del prestito aziendale e indica le coordinate per il rimborso.",
+   "stato_crm": "Deliberata Stato 30, attributo Notificata; CDS rientrato il 25/11/2026, data benestare vuota.",
+   "da_decidere": "Registrare il conteggio di estinzione del prestito aziendale e gestire il rimborso, verificando le coordinate direttamente con l'azienda prima di pagare."
   }
  ]
 }

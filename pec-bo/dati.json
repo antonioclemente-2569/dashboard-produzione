@@ -1,6 +1,6 @@
 {
  "giorno": "2026-11-30",
- "aggiornato": "11:21",
+ "aggiornato": "12:22",
  "pec": [
   {
    "id": "1a21df95be6049ed",
@@ -193,6 +193,30 @@
    "inviato": "Nessun allegato: l'azienda comunica che non rilascerà alcun certificato di stipendio per ulteriori finanziamenti (altro finanziamento già in decorrenza).",
    "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 30/11/2026, data rientro CDS vuota; PEC senza nominativo, pratica individuata per azienda.",
    "da_decidere": "Confermare l'abbinamento alla pratica, informare cliente e Credit Manager e valutare archiviazione o alternativa."
+  },
+  {
+   "id": "1a22c23000b00a98",
+   "data_invio": "2026-11-30T11:07:01Z",
+   "ricevuta": "30/11/2026 ore 11:44",
+   "azienda": "OPERA LABORATORI S.P.A.",
+   "mittente": "amministrazione@pec.operalaboratori.com",
+   "rif": "Pratica CRM 12x6568225",
+   "oggetto": "R: POSTA CERTIFICATA: RICHIESTA INFORMAZIONI SU [cliente]",
+   "inviato": "Solo testo, nessun PDF: risponde alla richiesta informazioni comunicando che al momento non accetta finanziamenti tramite delegazione di pagamento.",
+   "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 24/11/2026.",
+   "da_decidere": "Decidere come procedere: valutare cessione del quinto in alternativa alla delega, informare il cliente oppure archiviare la pratica."
+  },
+  {
+   "id": "1a22c230ceba9e1a",
+   "data_invio": "2026-11-30T11:07:04Z",
+   "ricevuta": "30/11/2026 ore 11:20",
+   "azienda": "SALERNO PULITA S.P.A.",
+   "mittente": "amministrazione@pec.salernopulita.it",
+   "rif": "Pratica CRM 12x6525554",
+   "oggetto": "Ricevuta di Avvenuta protocollazione",
+   "inviato": "Solo una ricevuta automatica di avvenuta protocollazione, senza testo e senza PDF; non è un certificato di stipendio.",
+   "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 16/11/2026; PEC senza nominativo, pratica individuata per azienda.",
+   "da_decidere": "Nulla di urgente: richiesta protocollata dall'azienda, restare in attesa del CDS ed eventualmente sollecitare."
   }
  ]
 }

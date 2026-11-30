@@ -1,6 +1,6 @@
 {
  "giorno": "2026-11-30",
- "aggiornato": "17:21",
+ "aggiornato": "18:21",
  "pec": [
   {
    "id": "1a21df95be6049ed",
@@ -325,6 +325,54 @@
    "inviato": "Risposta senza PDF alla nostra richiesta del 27/11: comunica il valore di estinzione del prestito aziendale e indica le coordinate per il rimborso.",
    "stato_crm": "Deliberata Stato 30, attributo Notificata; CDS rientrato il 25/11/2026, data benestare vuota.",
    "da_decidere": "Registrare il conteggio di estinzione del prestito aziendale e gestire il rimborso, verificando le coordinate direttamente con l'azienda prima di pagare."
+  },
+  {
+   "id": "1a22d6c73ae6fbfb",
+   "data_invio": "2026-11-30T17:06:51Z",
+   "ricevuta": "30/11/2026 ore 17:58",
+   "azienda": "D & D S.R.L.",
+   "mittente": "confezionidedsrl@legalmail.it",
+   "rif": "Pratica CRM 12x4996250",
+   "oggetto": "RE: [cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Risposta (RE:) al nostro sollecito CDS: il testo riporta solo il sollecito e non risulta un PDF proprio dell'azienda (solo file tecnici della PEC).",
+   "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 23/11/2026, sollecito 30/11/2026, rientro CDS vuoto; in CRM manca il codice fiscale.",
+   "da_decidere": "Verificare la PEC originale per capire se il CDS è allegato o se l'azienda ha risposto per errore; se manca, ricontattare l'azienda."
+  },
+  {
+   "id": "1a22d6c7b95a04e5",
+   "data_invio": "2026-11-30T17:06:53Z",
+   "ricevuta": "30/11/2026 ore 17:35",
+   "azienda": "GAROFOLI SPA",
+   "mittente": "amministrazione@pec.garofolispa.eu",
+   "rif": "Pratica CRM 12x2339796",
+   "oggetto": "Re:RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Nessun CDS: l'azienda rifiuta perché il dipendente ha già un prestito in corso e per politica aziendale non accetta deleghe di pagamento.",
+   "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 30/11/2026, rientro vuoto; PEC senza nominativo, pratica individuata per azienda.",
+   "da_decidere": "Confermare l'abbinamento alla pratica; valutare se proseguire con sola cessione del quinto (chiedendo il CDS) o chiudere/archiviare la pratica."
+  },
+  {
+   "id": "1a22d6c85e645304",
+   "data_invio": "2026-11-30T17:06:56Z",
+   "ricevuta": "30/11/2026 ore 17:07",
+   "azienda": "Bormioli Pharma Spa",
+   "mittente": "personale@pec.bormiolipharma.com",
+   "rif": "Contratto 292237",
+   "oggetto": "Sollecito urgente rilascio atto di benestare - Pratica 292237 [cliente]",
+   "inviato": "Nessun allegato: risposta al sollecito, l'atto di benestare è arrivato il 27/11 e lo invieranno appena firmato dal procuratore speciale.",
+   "stato_crm": "Deliberata Stato 30 / Notificata; data benestare vuota.",
+   "da_decidere": "Nessuna azione urgente: attendere il benestare firmato, eventualmente annotando la risposta sulla pratica."
+  },
+  {
+   "id": "1a22d6c8f7c92469",
+   "data_invio": "2026-11-30T17:06:58Z",
+   "ricevuta": "30/11/2026 ore 17:11",
+   "azienda": "MADONNINA 2 S.R.L.",
+   "mittente": "madonnina2@ditech.telecompost.it",
+   "rif": "Pratica non individuata",
+   "oggetto": "CAMBIO INDIRIZZO PEC",
+   "inviato": "Comunicazione generica senza allegati: l'azienda indica da oggi il nuovo indirizzo PEC madonnina2@pecpvs.it.",
+   "stato_crm": "Azienda presente in Accounts (11x5761430); unica pratica collegata archiviata, nessuna pratica individuata.",
+   "da_decidere": "Aggiornare l'indirizzo PEC dell'azienda nell'anagrafica CRM."
   }
  ]
 }

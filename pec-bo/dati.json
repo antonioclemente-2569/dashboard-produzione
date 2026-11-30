@@ -1,6 +1,6 @@
 {
  "giorno": "2026-11-30",
- "aggiornato": "13:22",
+ "aggiornato": "14:24",
  "pec": [
   {
    "id": "1a21df95be6049ed",
@@ -241,6 +241,18 @@
    "inviato": "Nuova ricevuta automatica di avvenuta protocollazione, senza testo e senza PDF; probabilmente riferita al sollecito CDS del 29/11/2026.",
    "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 16/11/2026, sollecito 29/11/2026; PEC senza nominativo, pratica individuata per azienda.",
    "da_decidere": "Nessuna azione sul CRM: attendere il certificato compilato ed eventualmente risollecitare; verificare l'abbinamento alla pratica."
+  },
+  {
+   "id": "1a22c91d8e157deb",
+   "data_invio": "2026-11-30T13:08:05Z",
+   "ricevuta": "30/11/2026 ore 13:32",
+   "azienda": "Stellantis Europe SpA",
+   "mittente": "fcaservices.cessionequinto@pec.fcagroup.com",
+   "rif": "Pratica CRM 12x6521684",
+   "oggetto": "AutoReply [[cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO]",
+   "inviato": "Ennesima risposta automatica (AutoReply) al sollecito CDS, senza testo né PDF dell'azienda: non è un rientro CDS.",
+   "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 17/11/2026, sollecito 30/11/2026, nessun rientro registrato.",
+   "da_decidere": "Nulla di urgente: attendere il certificato; se non arriva, valutare nuovo sollecito o contatto diretto con l'ufficio cessioni FCA."
   }
  ]
 }

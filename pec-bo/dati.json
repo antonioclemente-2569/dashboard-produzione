@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-01",
- "aggiornato": "10:21",
+ "aggiornato": "12:21",
  "pec": [
   {
    "id": "1a22d6c73ae6fbfb",
@@ -133,6 +133,18 @@
    "inviato": "PDF di protocollo con oggetto \"Benestare cessione del quinto\", senza testo né nominativo (contenuto non aperto).",
    "stato_crm": "Nessuna azienda \"Inarcassa\" presente in Accounts: pratica non individuata.",
    "da_decidere": "Aprire il PDF, identificare il cliente e verificare che il benestare sia senza riserve; poi registrare data benestare e allegato sulla pratica."
+  },
+  {
+   "id": "1a23148fb7be4f65",
+   "data_invio": "2026-12-01T11:06:36Z",
+   "ricevuta": "01/12/2026 ore 11:38",
+   "azienda": "4P srl",
+   "mittente": "4plaigueglia@pec.it",
+   "rif": "Pratica CRM 12x6573918",
+   "oggetto": "Re:CERTIFICATO DI STIPENDIO vs dipendente [cliente]",
+   "inviato": "Rettifica del certificato di stipendio già inviato il 25/11/2026, comprensivo di delega di pagamento, con un certificato di stipendio in PDF (contenuto non aperto).",
+   "stato_crm": "Da ripresentare, attributo Archiviata; CDS richiesto il 24/11/2026 e già registrato come rientrato il 25/11/2026.",
+   "da_decidere": "Valutare se allegare il CDS rettificato (con delega di pagamento) alla pratica e se riprendere/ripresentare la pratica archiviata."
   }
  ]
 }

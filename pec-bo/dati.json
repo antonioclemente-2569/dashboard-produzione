@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-01",
- "aggiornato": "09:21",
+ "aggiornato": "10:21",
  "pec": [
   {
    "id": "1a22d6c73ae6fbfb",
@@ -97,6 +97,42 @@
    "inviato": "Nessun CDS: l'azienda non può compilarlo perché la dipendente lavora a domicilio senza retribuzione fissa; si dichiara disponibile a fornire altra documentazione.",
    "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 27/11/2026, rientro CDS vuoto.",
    "da_decidere": "Valutare se la pratica è percorribile con documentazione alternativa (es. buste paga) o va declinata/archiviata, avvisando Credit Manager e cliente."
+  },
+  {
+   "id": "1a230dbe523010ec",
+   "data_invio": "2026-12-01T09:07:26Z",
+   "ricevuta": "01/12/2026 ore 09:44",
+   "azienda": "OFFICINA GRAZIANI SRL",
+   "mittente": "officinagrazianisrl@legalmail.it",
+   "rif": "Contratto 289563",
+   "oggetto": "FWD: Notifica richiesta recesso rapporto di lavoro - [cliente]",
+   "inviato": "Comunicazione di dimissione volontaria/risoluzione consensuale del dipendente, con PDF di notifica recesso dal rapporto di lavoro (contenuto non aperto).",
+   "stato_crm": "Liquidata Stato 60, attributo ASSEGNATO AI; CDS rientrato il 22/09/2026.",
+   "da_decidere": "Pratica già liquidata e dipendente dimesso: valutare la comunicazione a Cofidis/assicurazione e la gestione del TFR/cessazione."
+  },
+  {
+   "id": "1a230dbecfd85115",
+   "data_invio": "2026-12-01T09:07:29Z",
+   "ricevuta": "01/12/2026 ore 09:41",
+   "azienda": "CIGIERRE - COMPAGNIA GENERALE RISTORAZIONE S.P.A.",
+   "mittente": "cigierre_personale@legalmail.it",
+   "rif": "Pratica CRM 12x6560267",
+   "oggetto": "CIGIERRE SPA 01896000302 - INVIO CERTIFICATO DI STIPENDIO [cliente]",
+   "inviato": "L'azienda invia in allegato un certificato di stipendio in PDF (contenuto non aperto).",
+   "stato_crm": "Ritirata dal cliente Pre Stato 5, attributo Archiviata; CDS richiesto 21/11, sollecitato 30/11.",
+   "da_decidere": "CDS rientrato su pratica archiviata come ritirata dal cliente: valutare se riaprire la pratica o ricontattare il cliente."
+  },
+  {
+   "id": "1a230dbf71b16e85",
+   "data_invio": "2026-12-01T09:07:31Z",
+   "ricevuta": "01/12/2026 ore 09:21",
+   "azienda": "Inarcassa",
+   "mittente": "protocollo@pec.inarcassa.org",
+   "rif": "Pratica non individuata",
+   "oggetto": "Protocollo nr: 2274257 - del 01/12/2026 - Inarcassa - Inarcassa Benestare cessione del quinto",
+   "inviato": "PDF di protocollo con oggetto \"Benestare cessione del quinto\", senza testo né nominativo (contenuto non aperto).",
+   "stato_crm": "Nessuna azienda \"Inarcassa\" presente in Accounts: pratica non individuata.",
+   "da_decidere": "Aprire il PDF, identificare il cliente e verificare che il benestare sia senza riserve; poi registrare data benestare e allegato sulla pratica."
   }
  ]
 }

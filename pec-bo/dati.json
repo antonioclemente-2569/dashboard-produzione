@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-01",
- "aggiornato": "14:21",
+ "aggiornato": "15:21",
  "pec": [
   {
    "id": "1a22d6c73ae6fbfb",
@@ -169,6 +169,42 @@
    "inviato": "Solo una risposta automatica (AutoReply) al nostro sollecito di rilascio CDS, senza PDF dell'azienda: non è un rientro CDS.",
    "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto il 17/11/2026, ultimo sollecito il 01/12/2026, nessun rientro registrato.",
    "da_decidere": "L'AutoReply arriva a ogni sollecito senza CDS: valutare un contatto diretto con l'ufficio cessioni FCA o con il cliente invece di altri solleciti PEC."
+  },
+  {
+   "id": "1a231ef349913beb",
+   "data_invio": "2026-12-01T14:08:10Z",
+   "ricevuta": "01/12/2026 ore 14:07",
+   "azienda": "COOP LOMBARDIA SOCIETA' COOPERATIVA",
+   "mittente": "amministrazionepersonale@pec.lombardia.coop.it",
+   "rif": "Pratica CRM 12x6583855",
+   "oggetto": "Fw:CERTIFICATO DI STIPENDIO vs dipendente [cliente]",
+   "inviato": "Risposta al sollecito senza PDF: l'azienda non rilascia certificati di stipendio (dati da ricavare dai cedolini) e non accetta deleghe di pagamento.",
+   "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 27/11/2026, sollecito 01/12/2026, rientro CDS vuoto.",
+   "da_decidere": "Decidere se procedere con i cedolini forniti dal cliente (solo cessione, senza delega) o rivedere la pratica; valutare lo stop ai solleciti CDS."
+  },
+  {
+   "id": "1a231ef3d8cc4a63",
+   "data_invio": "2026-12-01T14:08:12Z",
+   "ricevuta": "01/12/2026 ore 14:38",
+   "azienda": "N.G.A. AUTOTRASPORTI S.R.L.",
+   "mittente": "ngaautotrasportisrl@legalmail.it",
+   "rif": "Pratica CRM 12x6593530",
+   "oggetto": "R: POSTA CERTIFICATA: [cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Risposta al sollecito senza PDF: il certificato è pronto ma manca la firma del dipendente, che rientra al lavoro il 02/12/2026.",
+   "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 27/11/2026, sollecito 01/12/2026, rientro CDS vuoto.",
+   "da_decidere": "Nessuna azione urgente: attendere il CDS firmato nei prossimi giorni ed evitare nuovi solleciti nel frattempo."
+  },
+  {
+   "id": "1a231ef49ca8106d",
+   "data_invio": "2026-12-01T14:08:14Z",
+   "ricevuta": "01/12/2026 ore 14:10",
+   "azienda": "Salerno Pulita S.p.A.",
+   "mittente": "amministrazione@pec.salernopulita.it",
+   "rif": "Pratica non individuata",
+   "oggetto": "Ricevuta di Avvenuta protocollazione",
+   "inviato": "Ricevuta automatica di avvenuta protocollazione, senza testo né PDF: non è un certificato né un benestare.",
+   "stato_crm": "Azienda presente in Accounts (11x1086246); probabile riferimento alla pratica 12x6525554 (In Attesa CDS, sollecito del 01/12/2026).",
+   "da_decidere": "Nessuna azione: solo per conoscenza, la richiesta risulta protocollata dall'azienda."
   }
  ]
 }

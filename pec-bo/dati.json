@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-01",
- "aggiornato": "13:22",
+ "aggiornato": "14:21",
  "pec": [
   {
    "id": "1a22d6c73ae6fbfb",
@@ -157,6 +157,18 @@
    "inviato": "Risposta ai chiarimenti sulla delegazione di pagamento: dai nomi dei PDF sembra una determinazione negativa sull'istanza di finanziamento (contenuto non aperto).",
    "stato_crm": "Pratica 12x6537159 Deliberata Stato 30, attributo Attesa Notifica (amministrazione MEF); presente pratica precedente già Respinta/Archiviata.",
    "da_decidere": "Verificare i PDF; se la delegazione è negata, decidere come gestire la pratica (blocco notifica, contatto con cliente e mandante, eventuale respingimento)."
+  },
+  {
+   "id": "1a231b83e3040f76",
+   "data_invio": "2026-12-01T13:08:08Z",
+   "ricevuta": "01/12/2026 ore 13:32",
+   "azienda": "FCA Services / Stellantis",
+   "mittente": "fcaservices.cessionequinto@pec.fcagroup.com",
+   "rif": "Pratica CRM 12x6521684",
+   "oggetto": "AutoReply [[cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO]",
+   "inviato": "Solo una risposta automatica (AutoReply) al nostro sollecito di rilascio CDS, senza PDF dell'azienda: non è un rientro CDS.",
+   "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto il 17/11/2026, ultimo sollecito il 01/12/2026, nessun rientro registrato.",
+   "da_decidere": "L'AutoReply arriva a ogni sollecito senza CDS: valutare un contatto diretto con l'ufficio cessioni FCA o con il cliente invece di altri solleciti PEC."
   }
  ]
 }

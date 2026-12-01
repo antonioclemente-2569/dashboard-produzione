@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-01",
- "aggiornato": "12:21",
+ "aggiornato": "13:22",
  "pec": [
   {
    "id": "1a22d6c73ae6fbfb",
@@ -145,6 +145,18 @@
    "inviato": "Rettifica del certificato di stipendio già inviato il 25/11/2026, comprensivo di delega di pagamento, con un certificato di stipendio in PDF (contenuto non aperto).",
    "stato_crm": "Da ripresentare, attributo Archiviata; CDS richiesto il 24/11/2026 e già registrato come rientrato il 25/11/2026.",
    "da_decidere": "Valutare se allegare il CDS rettificato (con delega di pagamento) alla pratica e se riprendere/ripresentare la pratica archiviata."
+  },
+  {
+   "id": "1a23180093dc5f4f",
+   "data_invio": "2026-12-01T12:06:44Z",
+   "ricevuta": "01/12/2026 ore 12:35",
+   "azienda": "Istituto Comprensivo Selargius",
+   "mittente": "caic8ae00a@pec.istruzione.it",
+   "rif": "Contratto 292030",
+   "oggetto": "RE: POSTA CERTIFICATA: Fw:Chiarimenti su riscontro richiesta delegazione di pagamento sig. [cliente]",
+   "inviato": "Risposta ai chiarimenti sulla delegazione di pagamento: dai nomi dei PDF sembra una determinazione negativa sull'istanza di finanziamento (contenuto non aperto).",
+   "stato_crm": "Pratica 12x6537159 Deliberata Stato 30, attributo Attesa Notifica (amministrazione MEF); presente pratica precedente già Respinta/Archiviata.",
+   "da_decidere": "Verificare i PDF; se la delegazione è negata, decidere come gestire la pratica (blocco notifica, contatto con cliente e mandante, eventuale respingimento)."
   }
  ]
 }

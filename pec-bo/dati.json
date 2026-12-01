@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-01",
- "aggiornato": "15:21",
+ "aggiornato": "16:22",
  "pec": [
   {
    "id": "1a22d6c73ae6fbfb",
@@ -205,6 +205,18 @@
    "inviato": "Ricevuta automatica di avvenuta protocollazione, senza testo né PDF: non è un certificato né un benestare.",
    "stato_crm": "Azienda presente in Accounts (11x1086246); probabile riferimento alla pratica 12x6525554 (In Attesa CDS, sollecito del 01/12/2026).",
    "da_decidere": "Nessuna azione: solo per conoscenza, la richiesta risulta protocollata dall'azienda."
+  },
+  {
+   "id": "1a232260b058c5cb",
+   "data_invio": "2026-12-01T15:08:03Z",
+   "ricevuta": "01/12/2026 ore 15:14",
+   "azienda": "RTB House Italy S.r.l.",
+   "mittente": "rtbhouse.italy@pec.it",
+   "rif": "Pratica CRM 12x6569600",
+   "oggetto": "Re:[cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Nessun certificato: in risposta al sollecito l'azienda chiede se abbiamo un modulo CDS da compilare, essendo la prima richiesta che ricevono.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo Prev da Vendere; CDS richiesto 25/11/2026, sollecito 01/12/2026, rientro CDS vuoto.",
+   "da_decidere": "Rispondere via PEC all'azienda inviando il nostro modello di CDS (con indicazione dei punti 12 e 13)."
   }
  ]
 }

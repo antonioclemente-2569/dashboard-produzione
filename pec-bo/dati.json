@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-01",
- "aggiornato": "16:22",
+ "aggiornato": "17:21",
  "pec": [
   {
    "id": "1a22d6c73ae6fbfb",
@@ -217,6 +217,18 @@
    "inviato": "Nessun certificato: in risposta al sollecito l'azienda chiede se abbiamo un modulo CDS da compilare, essendo la prima richiesta che ricevono.",
    "stato_crm": "Da Inviare al mandante Stato 0, attributo Prev da Vendere; CDS richiesto 25/11/2026, sollecito 01/12/2026, rientro CDS vuoto.",
    "da_decidere": "Rispondere via PEC all'azienda inviando il nostro modello di CDS (con indicazione dei punti 12 e 13)."
+  },
+  {
+   "id": "1a2325c873902649",
+   "data_invio": "2026-12-01T16:07:34Z",
+   "ricevuta": "01/12/2026 ore 16:46",
+   "azienda": "Futura Ambiente S.r.l.",
+   "mittente": "giuziosrl@pec.it",
+   "rif": "Pratica CRM 12x6579797",
+   "oggetto": "Fw:[cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Nessun PDF: in risposta al sollecito CDS l'azienda dichiara che il nominativo non risulta essere mai stato alle sue dipendenze.",
+   "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 27/11/2026, sollecito 01/12/2026, rientro CDS vuoto.",
+   "da_decidere": "Verificare con il cliente il datore di lavoro corretto e reinviare la richiesta CDS all'azienda giusta o archiviare; valutare lo stop ai solleciti verso questa azienda."
   }
  ]
 }

@@ -1,19 +1,21 @@
 {
- "aggiornato": "2026-12-01 13:08",
- "etichetta": "Oggi, 01/12/2026 · aggiornati alle 13:08",
+ "aggiornato": "2026-12-01 16:08",
+ "etichetta": "Oggi, 01/12/2026 · aggiornati alle 16:08",
  "operatori": [
-  {"interno": "202", "operatore": "Marco Firrincieli", "chiamate_dialer": 41, "conversato_dialer_sec": 3169, "chiamate_manuali": 45, "manuali_con_risposta": 17, "conversato_manuali_sec": 506},
+  {"interno": "202", "operatore": "Marco Firrincieli", "chiamate_dialer": 65, "conversato_dialer_sec": 4701, "chiamate_manuali": 59, "manuali_con_risposta": 22, "conversato_manuali_sec": 1613},
   {"interno": "204", "operatore": "Marcel Honla", "chiamate_dialer": 0, "conversato_dialer_sec": 0, "chiamate_manuali": 0, "manuali_con_risposta": 0, "conversato_manuali_sec": 0},
-  {"interno": "205", "operatore": "Giovanni Sanglimbene", "chiamate_dialer": 52, "conversato_dialer_sec": 3430, "chiamate_manuali": 26, "manuali_con_risposta": 17, "conversato_manuali_sec": 2664},
-  {"interno": "206", "operatore": "Letizia Biddeci", "chiamate_dialer": 62, "conversato_dialer_sec": 6950, "chiamate_manuali": 0, "manuali_con_risposta": 0, "conversato_manuali_sec": 0},
-  {"interno": "208", "operatore": "Ludovica Baciucchi", "chiamate_dialer": 38, "conversato_dialer_sec": 4501, "chiamate_manuali": 14, "manuali_con_risposta": 6, "conversato_manuali_sec": 837},
-  {"interno": "215", "operatore": "Martina Giannotta", "chiamate_dialer": 51, "conversato_dialer_sec": 2725, "chiamate_manuali": 0, "manuali_con_risposta": 0, "conversato_manuali_sec": 0},
+  {"interno": "205", "operatore": "Giovanni Sanglimbene", "chiamate_dialer": 77, "conversato_dialer_sec": 4907, "chiamate_manuali": 51, "manuali_con_risposta": 31, "conversato_manuali_sec": 4345},
+  {"interno": "206", "operatore": "Letizia Biddeci", "chiamate_dialer": 91, "conversato_dialer_sec": 9751, "chiamate_manuali": 2, "manuali_con_risposta": 2, "conversato_manuali_sec": 533},
+  {"interno": "208", "operatore": "Ludovica Baciucchi", "chiamate_dialer": 58, "conversato_dialer_sec": 5821, "chiamate_manuali": 21, "manuali_con_risposta": 8, "conversato_manuali_sec": 1148},
+  {"interno": "215", "operatore": "Martina Giannotta", "chiamate_dialer": 78, "conversato_dialer_sec": 4318, "chiamate_manuali": 0, "manuali_con_risposta": 0, "conversato_manuali_sec": 0},
   {"interno": "233", "operatore": "Sara Camposano", "chiamate_dialer": 0, "conversato_dialer_sec": 0, "chiamate_manuali": 1, "manuali_con_risposta": 0, "conversato_manuali_sec": 0}
  ],
  "ore": [
   {"ora": "09", "conversato_dialer_sec": 5415, "conversato_manuali_sec": 712},
   {"ora": "10", "conversato_dialer_sec": 5501, "conversato_manuali_sec": 794},
   {"ora": "11", "conversato_dialer_sec": 4220, "conversato_manuali_sec": 1303},
-  {"ora": "12", "conversato_dialer_sec": 5639, "conversato_manuali_sec": 1198}
+  {"ora": "12", "conversato_dialer_sec": 5639, "conversato_manuali_sec": 1198},
+  {"ora": "14", "conversato_dialer_sec": 4368, "conversato_manuali_sec": 1610},
+  {"ora": "15", "conversato_dialer_sec": 4355, "conversato_manuali_sec": 2022}
  ]
 }

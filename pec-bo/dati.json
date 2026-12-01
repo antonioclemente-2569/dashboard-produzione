@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-01",
- "aggiornato": "17:21",
+ "aggiornato": "18:20",
  "pec": [
   {
    "id": "1a22d6c73ae6fbfb",
@@ -229,6 +229,18 @@
    "inviato": "Nessun PDF: in risposta al sollecito CDS l'azienda dichiara che il nominativo non risulta essere mai stato alle sue dipendenze.",
    "stato_crm": "Da Inviare al mandante Stato 0 / In Attesa CDS; CDS richiesto 27/11/2026, sollecito 01/12/2026, rientro CDS vuoto.",
    "da_decidere": "Verificare con il cliente il datore di lavoro corretto e reinviare la richiesta CDS all'azienda giusta o archiviare; valutare lo stop ai solleciti verso questa azienda."
+  },
+  {
+   "id": "1a232929deb2b3a1",
+   "data_invio": "2026-12-01T17:06:38Z",
+   "ricevuta": "01/12/2026 ore 17:36",
+   "azienda": "Adecco Italia",
+   "mittente": "adeccoitaliaspa@pec.it",
+   "rif": "Pratica CRM 12x6570424",
+   "oggetto": "R: POSTA CERTIFICATA: [cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Risposta al sollecito del 30/11 senza PDF: il rilascio del CDS richiede almeno 10 giorni lavorativi e l'azienda chiede di non sollecitare prima.",
+   "stato_crm": "Stato 00, attributo Archiviata; CDS richiesto il 24/11/2026, sollecito registrato il 01/12/2026, rientro CDS vuoto.",
+   "da_decidere": "Pratica archiviata: valutare se riattivarla e attendere il CDS (circa 10 gg lavorativi) o lasciarla archiviata; evitare altri solleciti prima dei tempi indicati."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "aggiornato": "16:22",
+ "aggiornato": "17:23",
  "pec": [
   {
    "id": "1a232929deb2b3a1",
@@ -337,6 +337,30 @@
    "inviato": "Risposta al sollecito CDS senza allegati: il dipendente avrebbe comunicato all'azienda che il certificato non è più necessario.",
    "stato_crm": "Da Inviare al mandante Stato 0, attributo Prev da Vendere; CDS richiesto 25/11/2026, sollecito 02/12/2026, rientro CDS vuoto.",
    "da_decidere": "Verificare con il cliente se rinuncia alla pratica (eventuale archiviazione) o se va richiesto di nuovo il CDS."
+  },
+  {
+   "id": "1a237832c86a1a35",
+   "data_invio": "2026-12-02T16:07:53Z",
+   "ricevuta": "02/12/2026 ore 16:52",
+   "azienda": "Eni Plenitude S.p.A.",
+   "mittente": "eniplenitude@pec.eniplenitude.com",
+   "rif": "Pratica CRM 12x6279729",
+   "oggetto": "RE: [cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Risposta al sollecito CDS del 02/12 senza certificato: l'azienda ha invitato il dipendente a richiedere lui il documento e a trasmettercelo, e chiede di rivolgerci a lui per i solleciti.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; CDS richiesto 20/11/2026, sollecito 02/12/2026, rientro CDS vuoto.",
+   "da_decidere": "Contattare il cliente perché si procuri il certificato di stipendio e ce lo invii; sospendere altri solleciti PEC all'azienda."
+  },
+  {
+   "id": "1a23783372f18c9a",
+   "data_invio": "2026-12-02T16:07:56Z",
+   "ricevuta": "02/12/2026 ore 16:15",
+   "azienda": "KRUK INVESTIMENTI S.R.L. (tramite professionista esterno)",
+   "mittente": "PEC di un professionista esterno (indirizzo omesso)",
+   "rif": "Pratica CRM 12x6218535",
+   "oggetto": "KRUK INVESTIMENTI S.R.L. - [cliente]",
+   "inviato": "PEC da un mittente esterno (non datore di lavoro) con testo e allegati non leggibili da qui: non è un rientro CDS né un benestare.",
+   "stato_crm": "Pratica In Lavorazione Stato 5, attributo In Preaccettazione, CDS richiesto 29/10/2026; sul cliente anche una pratica precedente Liquidata Stato 60. Abbinamento non certo.",
+   "da_decidere": "Aprire la PEC e valutare l'impatto sulla pratica in preaccettazione ed eventualmente su quella già liquidata."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "aggiornato": "11:21",
+ "aggiornato": "12:22",
  "pec": [
   {
    "id": "1a232929deb2b3a1",
@@ -121,6 +121,66 @@
    "inviato": "Solo testo (anche a Cofidis): dal 01/01/2027 il contratto passa a MSD Animal Health; chiede gli adempimenti per proseguire la trattenuta CQS. Probabile seconda segnalazione della stessa PEC.",
    "stato_crm": "Più pratiche sul cliente: contratto 276043 Liquidata Stato 60/Perfezionata, contratto 237042 Liquidata Stato 60, una Pratica Doppia.",
    "da_decidere": "Verificare se è un doppione della segnalazione MSD delle 09:57; indicare all'azienda gli adempimenti per il nuovo datore di lavoro, coordinandosi con Cofidis."
+  },
+  {
+   "id": "1a23670e7e73e9ed",
+   "data_invio": "2026-12-02T11:08:18Z",
+   "ricevuta": "02/12/2026 ore 12:03",
+   "azienda": "NICMA FACILITY SPA",
+   "mittente": "nicma.spa@legalmail.it",
+   "rif": "Contratto 292204",
+   "oggetto": "RE: Finanziamento 292204 [cliente] Cessione del Quinto dello Stipendio",
+   "inviato": "Risposta senza testo proprio (cita il nostro chiarimento sul rinnovo ex art. 39 della cessione in corso con Avvera) con un PDF di atto di benestare Cofidis, non aperto.",
+   "stato_crm": "Deliberata - Stato 30, attributo Notificata, data benestare vuota (non in Liquidata Stato 60).",
+   "da_decidere": "Aprire il PDF e verificare se il benestare è firmato senza riserve; se sì registrare il rientro a mano, tenendo conto dell'estinzione contestuale della cessione Avvera."
+  },
+  {
+   "id": "1a23670f1184560f",
+   "data_invio": "2026-12-02T11:08:20Z",
+   "ricevuta": "02/12/2026 ore 11:22",
+   "azienda": "R.I. S.P.A.",
+   "mittente": "r.i.spa@legalmail.it",
+   "rif": "Contratto 291869",
+   "oggetto": "Re: POSTA CERTIFICATA: Finanziamento 291869 [cliente] Cessione del Quinto dello Stipendio",
+   "inviato": "Solo testo, nessun PDF: prende atto della cessione, darà corso alla trattenuta e precisa che la società non sottoscrive atti di benestare.",
+   "stato_crm": "Deliberata - Stato 30, attributo Notificata, data benestare vuota; rientro non registrato in automatico.",
+   "da_decidere": "Valutare se la presa d'atto via PEC vale come benestare; in tal caso registrare a mano la data benestare 02/12/2026."
+  },
+  {
+   "id": "1a23670fb8cbb45f",
+   "data_invio": "2026-12-02T11:08:23Z",
+   "ricevuta": "02/12/2026 ore 11:43",
+   "azienda": "ARGO TRACTORS SPA",
+   "mittente": "hr@pec.argotractors.com",
+   "rif": "Pratica CRM 12x6586829",
+   "oggetto": "RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Rifiuto senza PDF: l'azienda non rilascia CDS, benestare né delegazioni, solo attestazione di servizio su richiesta del dipendente; la rata partirà dopo l'estinzione di un prestito Prestitalia.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; CDS richiesto il 02/12/2026.",
+   "da_decidere": "Chiedere al cliente l'attestazione di servizio o documentazione alternativa e gestire il vincolo di estinzione del prestito Prestitalia."
+  },
+  {
+   "id": "1a2367106073bf7c",
+   "data_invio": "2026-12-02T11:08:26Z",
+   "ricevuta": "02/12/2026 ore 11:34",
+   "azienda": "COSP TECNO SERVICE SOC. COOPERATIVA",
+   "mittente": "cosptecnoservice@legalmail.it",
+   "rif": "Pratica non individuata",
+   "oggetto": "DETTAGLIO BONIFICO",
+   "inviato": "Trasmette in allegato un PDF con il dettaglio di un bonifico (contenuto non aperto), senza indicare il cliente.",
+   "stato_crm": "Nessuna pratica aperta per questa azienda: le pratiche collegate sono archiviate oppure liquidate e perfezionate.",
+   "da_decidere": "Aprire il PDF, capire a quale cliente o versamento si riferisce e inoltrarlo a chi gestisce incassi ed estinzioni."
+  },
+  {
+   "id": "1a2367115fd77b47",
+   "data_invio": "2026-12-02T11:08:30Z",
+   "ricevuta": "02/12/2026 ore 11:47",
+   "azienda": "STARFOOD S.R.L.",
+   "mittente": "starfoodcompany@legalmail.it",
+   "rif": "Pratica CRM 12x6586933",
+   "oggetto": "Re: POSTA CERTIFICATA: [cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Nessun PDF: comunica di aver già rilasciato il 30/11 un certificato di stipendio per un'altra finanziaria, già in possesso della lavoratrice.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; CDS richiesto il 26/11/2026, sollecito del 01/12/2026.",
+   "da_decidere": "Chiedere il CDS direttamente alla cliente e valutare il rischio concorrenza (altra finanziaria)."
   }
  ]
 }

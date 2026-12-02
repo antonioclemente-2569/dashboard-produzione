@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "aggiornato": "14:21",
+ "aggiornato": "15:21",
  "pec": [
   {
    "id": "1a232929deb2b3a1",
@@ -289,6 +289,30 @@
    "inviato": "Ricevuta automatica di avvenuta protocollazione di una nostra PEC, senza testo e senza PDF.",
    "stato_crm": "Per l'azienda risulta una sola pratica in attesa (12x6525554, Da Inviare al mandante Stato 0, In Attesa CDS, CDS richiesto 16/11/2026): probabile ma non certo il collegamento.",
    "da_decidere": "Nulla: restare in attesa del certificato."
+  },
+  {
+   "id": "1a23715b3f0ef7e1",
+   "data_invio": "2026-12-02T14:08:18Z",
+   "ricevuta": "02/12/2026 ore 14:28",
+   "azienda": "GSG S.R.L.",
+   "mittente": "gsgsrl1@legalmail.it",
+   "rif": "Pratica CRM 12x6591043",
+   "oggetto": "RE: [cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Nuova risposta (RE:) al nostro sollecito CDS senza testo proprio e senza PDF dell'azienda: allegato solo il nostro sollecito, nessun certificato rientrato.",
+   "stato_crm": "Ritirata dal cliente Pre Stato 5, attributo Archiviata; CDS richiesto 27/11/2026, sollecito 02/12/2026.",
+   "da_decidere": "Pratica ritirata e archiviata: verificare se bloccare i solleciti CDS e se rispondere all'azienda (chiedere il certificato solo se la pratica viene riattivata)."
+  },
+  {
+   "id": "1a23715bcf29c54d",
+   "data_invio": "2026-12-02T14:08:21Z",
+   "ricevuta": "02/12/2026 ore 14:33",
+   "azienda": "WINFLOW",
+   "mittente": "winflow@legalmail.it",
+   "rif": "Pratica CRM 12x6594607",
+   "oggetto": "Re: [cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO [kid#54sdnfsn]",
+   "inviato": "Risposta al sollecito CDS con codice ticket, senza testo leggibile e senza PDF: sembra una presa in carico automatica, nessun certificato rientrato.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; CDS richiesto 27/11/2026, sollecito 02/12/2026, rientro CDS vuoto.",
+   "da_decidere": "Aprire la PEC per verificarne il contenuto e restare in attesa del certificato (eventualmente rispondere citando il codice ticket)."
   }
  ]
 }

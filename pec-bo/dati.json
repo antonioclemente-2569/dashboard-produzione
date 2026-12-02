@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "aggiornato": "08:21",
+ "aggiornato": "09:21",
  "pec": [
   {
    "id": "1a232929deb2b3a1",
@@ -25,6 +25,42 @@
    "inviato": "Risposta (RE:) al nostro sollecito CDS del 27/11: il testo riporta solo il sollecito e non risulta un PDF dell'azienda (solo file tecnici PEC).",
    "stato_crm": "Da Inviare al mandante Stato 0, attributo Archiviata; CDS richiesto 27/11/2026, sollecito 01/12/2026, rientro CDS vuoto.",
    "da_decidere": "Aprire la PEC e verificare se il CDS è allegato (anche dentro l'eml); se sì, valutare la riapertura della pratica e registrare il rientro a mano."
+  },
+  {
+   "id": "1a235cb5e31a0ccb",
+   "data_invio": "2026-12-02T08:07:30Z",
+   "ricevuta": "02/12/2026 ore 08:51",
+   "azienda": "ALBERGO CRISTALLO SRL",
+   "mittente": "3951854@pec.it",
+   "rif": "Contratto 292044",
+   "oggetto": "Re: Sollecito urgente rilascio atto di benestare – Pratica 292044 [cliente]",
+   "inviato": "Risposta al sollecito benestare (\"vi invio atto richiesto\") con un PDF allegato, probabile atto di benestare (contenuto non aperto).",
+   "stato_crm": "Deliberata - Stato 30, attributo Notificata, data benestare vuota.",
+   "da_decidere": "Pratica non in Liquidata Stato 60, rientro automatico non fatto: verificare il PDF e registrare a mano il benestare (data 02/12/2026) e lo stato corretto."
+  },
+  {
+   "id": "1a235cb690d25508",
+   "data_invio": "2026-12-02T08:07:32Z",
+   "ricevuta": "02/12/2026 ore 08:47",
+   "azienda": "VERTICAL SRL",
+   "mittente": "verticalsrl1@pec.it",
+   "rif": "Pratica CRM 12x6583138",
+   "oggetto": "Re:[cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Risposta al sollecito CDS del 30/11 (\"ecco quanto richiesto\") con un PDF allegato, probabile scansione di un certificato di stipendio (non aperto).",
+   "stato_crm": "Da ripresentare, attributo Archiviata; CDS richiesto 26/11, sollecito 30/11, rientro CDS vuoto.",
+   "da_decidere": "Pratica archiviata, rientro non registrato: valutare se riattivarla o ripresentarla e registrare il CDS a mano."
+  },
+  {
+   "id": "1a235cb7342546a5",
+   "data_invio": "2026-12-02T08:07:35Z",
+   "ricevuta": "02/12/2026 ore 08:18",
+   "azienda": "L.T.E. Legatoria Tipografica Editoriale S.r.l.",
+   "mittente": "lte.snc@legalmail.it",
+   "rif": "Pratica CRM 12x6550765",
+   "oggetto": "RE: [cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Risposta (RE:) al nostro sollecito senza testo proprio e senza PDF allegato: risulta solo il nostro messaggio citato.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; richiesta 20/11, sollecito 01/12, rientro CDS vuoto.",
+   "da_decidere": "CDS non arrivato: verificare con l'azienda se l'invio è avvenuto senza allegato e chiedere di rimandare il certificato."
   }
  ]
 }

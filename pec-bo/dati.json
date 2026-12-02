@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "aggiornato": "10:20",
+ "aggiornato": "11:21",
  "pec": [
   {
    "id": "1a232929deb2b3a1",
@@ -97,6 +97,30 @@
    "inviato": "Solo testo: dal 01/01/2027 il contratto passa per cessione a MSD Animal Health e l'azienda chiede quali documenti servono per proseguire la trattenuta CQS.",
    "stato_crm": "Più pratiche sul cliente: contratto 276043 Liquidata Stato 60/Perfezionata, contratto 237042 Liquidata Stato 60, una Pratica Doppia.",
    "da_decidere": "Verificare il finanziamento in corso (presumibilmente 276043), coordinarsi con Cofidis per il cambio datore di lavoro (notifica/nuovo benestare) e rispondere all'azienda."
+  },
+  {
+   "id": "1a2363975324d343",
+   "data_invio": "2026-12-02T10:07:45Z",
+   "ricevuta": "02/12/2026 ore 10:41",
+   "azienda": "A.M.I.CO. Società Cooperativa Impresa Sociale",
+   "mittente": "amicoservizi@pec.it",
+   "rif": "Pratica CRM 12x6560954",
+   "oggetto": "R: [cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Solo conferma di ricezione del nostro sollecito del 01/12 (\"vi risponderemo appena possibile\"), nessun PDF: il CDS non è rientrato.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo Assegnata NR; CDS richiesto 21/11/2026, sollecito 01/12/2026, rientro CDS vuoto.",
+   "da_decidere": "Nulla di urgente: restare in attesa del certificato di stipendio."
+  },
+  {
+   "id": "1a236397fa7f4d27",
+   "data_invio": "2026-12-02T10:07:47Z",
+   "ricevuta": "02/12/2026 ore 09:59",
+   "azienda": "MSD Italia S.r.l.",
+   "mittente": "msditaliasrl@pec.it",
+   "rif": "Pratica non individuata",
+   "oggetto": "Cessione di contratto [cliente]",
+   "inviato": "Solo testo (anche a Cofidis): dal 01/01/2027 il contratto passa a MSD Animal Health; chiede gli adempimenti per proseguire la trattenuta CQS. Probabile seconda segnalazione della stessa PEC.",
+   "stato_crm": "Più pratiche sul cliente: contratto 276043 Liquidata Stato 60/Perfezionata, contratto 237042 Liquidata Stato 60, una Pratica Doppia.",
+   "da_decidere": "Verificare se è un doppione della segnalazione MSD delle 09:57; indicare all'azienda gli adempimenti per il nuovo datore di lavoro, coordinandosi con Cofidis."
   }
  ]
 }

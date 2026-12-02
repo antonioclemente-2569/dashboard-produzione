@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "aggiornato": "17:23",
+ "aggiornato": "19:21",
  "pec": [
   {
    "id": "1a232929deb2b3a1",
@@ -361,6 +361,30 @@
    "inviato": "PEC da un mittente esterno (non datore di lavoro) con testo e allegati non leggibili da qui: non è un rientro CDS né un benestare.",
    "stato_crm": "Pratica In Lavorazione Stato 5, attributo In Preaccettazione, CDS richiesto 29/10/2026; sul cliente anche una pratica precedente Liquidata Stato 60. Abbinamento non certo.",
    "da_decidere": "Aprire la PEC e valutare l'impatto sulla pratica in preaccettazione ed eventualmente su quella già liquidata."
+  },
+  {
+   "id": "1a237f049971414d",
+   "data_invio": "2026-12-02T18:07:03Z",
+   "ricevuta": "02/12/2026 ore 18:31",
+   "azienda": "LANZO Scarl - Direzione del Personale",
+   "mittente": "dp.ss@legalmail.it",
+   "rif": "Pratica CRM 12x6590601",
+   "oggetto": "LANZO Scarl - Stato di servizio [cliente]",
+   "inviato": "Testo \"si prega di prendere visione di quanto allegato\" con un PDF che dal titolo è uno stato di servizio, non un certificato di stipendio (non aperto).",
+   "stato_crm": "Da ripresentare, attributo ASSEGNATO AI; CDS richiesto 27/11/2026, rientro CDS vuoto; sul cliente anche altre 2 pratiche archiviate.",
+   "da_decidere": "Verificare se lo stato di servizio basta al posto del CDS e in tal caso registrare il rientro a mano; altrimenti sollecitare il certificato di stipendio."
+  },
+  {
+   "id": "1a237f055c9c1764",
+   "data_invio": "2026-12-02T18:07:06Z",
+   "ricevuta": "02/12/2026 ore 18:33",
+   "azienda": "LANZO Scarl - Direzione del Personale",
+   "mittente": "dp.ss@legalmail.it",
+   "rif": "Pratica CRM 12x6600189",
+   "oggetto": "LANZO Scarl - Stato di servizio [cliente]",
+   "inviato": "Testo \"si prega di prendere visione di quanto allegato\" con un PDF che dal titolo è uno stato di servizio, non un certificato di stipendio (non aperto).",
+   "stato_crm": "Da ripresentare, attributo Archiviata; CDS richiesto 29/11/2026, rientro CDS vuoto.",
+   "da_decidere": "Pratica archiviata: valutare se riattivarla e se lo stato di servizio basta come CDS, oppure archiviare il documento."
   }
  ]
 }

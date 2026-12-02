@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "aggiornato": "09:21",
+ "aggiornato": "10:20",
  "pec": [
   {
    "id": "1a232929deb2b3a1",
@@ -61,6 +61,42 @@
    "inviato": "Risposta (RE:) al nostro sollecito senza testo proprio e senza PDF allegato: risulta solo il nostro messaggio citato.",
    "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; richiesta 20/11, sollecito 01/12, rientro CDS vuoto.",
    "da_decidere": "CDS non arrivato: verificare con l'azienda se l'invio è avvenuto senza allegato e chiedere di rimandare il certificato."
+  },
+  {
+   "id": "1a23602e04709a9d",
+   "data_invio": "2026-12-02T09:08:08Z",
+   "ricevuta": "02/12/2026 ore 09:35",
+   "azienda": "Cascina&Persona FA Società Cooperativa Sociale",
+   "mittente": "cascinaparadisofa@pec.it",
+   "rif": "Pratica CRM 12x6597178",
+   "oggetto": "Re:CERTIFICATO DI STIPENDIO vs dipendente [cliente]",
+   "inviato": "Risposta alla richiesta CDS del 01/12 con due PDF: un certificato di stipendio e una carta d'identità che sembra intestata a un'altra persona (non aperti).",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; CDS richiesto 01/12/2026, rientro CDS vuoto.",
+   "da_decidere": "Verificare che il certificato sia del cliente giusto e registrare il rientro CDS; gestire la carta d'identità di un terzo ricevuta per errore (privacy) e avvisare l'azienda."
+  },
+  {
+   "id": "1a23602e924aef0c",
+   "data_invio": "2026-12-02T09:08:10Z",
+   "ricevuta": "02/12/2026 ore 09:44",
+   "azienda": "STEF ITALIA SPA",
+   "mittente": "stef.risorseumane@pec.it",
+   "rif": "Pratica CRM 12x5982302",
+   "oggetto": "I: CERTIFICATO DI STIPENDIO vs dipendente [cliente]",
+   "inviato": "Trasmette un certificato di stipendio in PDF (non aperto) e precisa che l'azienda non accetta deleghe di pagamento.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; CDS richiesto 27/11/2026 ma data rientro CDS già valorizzata al 17/08/2026.",
+   "da_decidere": "Registrare a mano il nuovo rientro CDS aggiornando la data e allegare il PDF; pratica percorribile solo come cessione del quinto (niente delega)."
+  },
+  {
+   "id": "1a23602f48b67a51",
+   "data_invio": "2026-12-02T09:08:13Z",
+   "ricevuta": "02/12/2026 ore 09:57",
+   "azienda": "MSD Italia S.r.l.",
+   "mittente": "msditaliasrl@pec.it",
+   "rif": "Pratica non individuata",
+   "oggetto": "Cessione di contratto [cliente]",
+   "inviato": "Solo testo: dal 01/01/2027 il contratto passa per cessione a MSD Animal Health e l'azienda chiede quali documenti servono per proseguire la trattenuta CQS.",
+   "stato_crm": "Più pratiche sul cliente: contratto 276043 Liquidata Stato 60/Perfezionata, contratto 237042 Liquidata Stato 60, una Pratica Doppia.",
+   "da_decidere": "Verificare il finanziamento in corso (presumibilmente 276043), coordinarsi con Cofidis per il cambio datore di lavoro (notifica/nuovo benestare) e rispondere all'azienda."
   }
  ]
 }

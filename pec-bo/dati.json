@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "aggiornato": "13:21",
+ "aggiornato": "14:21",
  "pec": [
   {
    "id": "1a232929deb2b3a1",
@@ -229,6 +229,66 @@
    "inviato": "Nessun allegato: risponde al sollecito dicendo che il legale rappresentante è fuori Italia e rientra domani.",
    "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; CDS richiesto 23/11/2026, sollecito 01/12/2026, rientro CDS vuoto.",
    "da_decidere": "Nulla di urgente: attendere il CDS nei prossimi giorni ed eventualmente risollecitare."
+  },
+  {
+   "id": "1a236de775e7677f",
+   "data_invio": "2026-12-02T13:07:59Z",
+   "ricevuta": "02/12/2026 ore 13:38",
+   "azienda": "Enel Italia",
+   "mittente": "enelitalia@pec.enel.it",
+   "rif": "Pratica CRM 12x2956171",
+   "oggetto": "CERTIFICATO DI STIPENDIO vs dipendente [cliente] #119843507-8955352#",
+   "inviato": "PEC dal sistema di protocollo Enel senza testo, con un PDF e un file di segnatura: non è chiaro se sia il certificato di stipendio compilato o una ricevuta di protocollo.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; CDS richiesto 01/12/2026, rientro CDS vuoto.",
+   "da_decidere": "Aprire il PDF: se è il CDS compilato registrare il rientro e allegarlo alla pratica, altrimenti restare in attesa."
+  },
+  {
+   "id": "1a236de81c21070f",
+   "data_invio": "2026-12-02T13:08:01Z",
+   "ricevuta": "02/12/2026 ore 13:43",
+   "azienda": "Brescia Trasporti SpA - Uff. Personale",
+   "mittente": "areapersonale@legalmail.it",
+   "rif": "Pratica CRM 12x6461061",
+   "oggetto": "R: CERTIFICATO DI STIPENDIO vs dipendente [cliente] - TERZO SOLLECITO",
+   "inviato": "Terzo sollecito senza allegati: dopo le PEC del 16/11 e 24/11 senza risposta, l'azienda chiede se può inviare il CDS via PEC o con altra modalità (altrimenti posta ordinaria).",
+   "stato_crm": "Da ripresentare, attributo Archiviata; CDS richiesto il 04/11/2026.",
+   "da_decidere": "Rispondere all'azienda (anche solo per chiudere, la pratica è archiviata) e indicare se vogliamo comunque il certificato via PEC."
+  },
+  {
+   "id": "1a236de8b5059bff",
+   "data_invio": "2026-12-02T13:08:04Z",
+   "ricevuta": "02/12/2026 ore 13:57",
+   "azienda": "Tecnogen",
+   "mittente": "tecnogen@pec.it",
+   "rif": "Pratica CRM 12x6598912",
+   "oggetto": "R: [cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Risposta al sollecito senza certificato (solo immagini della firma): lo studio paghe sta elaborando i cedolini di novembre e invierà il CDS appena possibile.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; CDS richiesto 28/11/2026, sollecito 02/12/2026.",
+   "da_decidere": "Nulla di urgente: restare in attesa del certificato e valutare un nuovo sollecito tra qualche giorno."
+  },
+  {
+   "id": "1a236de946581109",
+   "data_invio": "2026-12-02T13:08:06Z",
+   "ricevuta": "02/12/2026 ore 13:32",
+   "azienda": "FCA / Stellantis - Cessione Quinto",
+   "mittente": "fcaservices.cessionequinto@pec.fcagroup.com",
+   "rif": "Pratica CRM 12x6521684",
+   "oggetto": "AutoReply [[cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO]",
+   "inviato": "Risposta automatica (AutoReply) al nostro sollecito, senza testo leggibile e senza PDF.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; CDS richiesto 17/11/2026, sollecito 02/12/2026.",
+   "da_decidere": "Nulla: è solo la conferma automatica di ricezione, restare in attesa del certificato."
+  },
+  {
+   "id": "1a236dea3ab04172",
+   "data_invio": "2026-12-02T13:08:10Z",
+   "ricevuta": "02/12/2026 ore 14:00",
+   "azienda": "Salerno Pulita S.p.A.",
+   "mittente": "amministrazione@pec.salernopulita.it",
+   "rif": "Pratica non individuata",
+   "oggetto": "Ricevuta di Avvenuta protocollazione",
+   "inviato": "Ricevuta automatica di avvenuta protocollazione di una nostra PEC, senza testo e senza PDF.",
+   "stato_crm": "Per l'azienda risulta una sola pratica in attesa (12x6525554, Da Inviare al mandante Stato 0, In Attesa CDS, CDS richiesto 16/11/2026): probabile ma non certo il collegamento.",
+   "da_decidere": "Nulla: restare in attesa del certificato."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "aggiornato": "12:22",
+ "aggiornato": "13:21",
  "pec": [
   {
    "id": "1a232929deb2b3a1",
@@ -181,6 +181,54 @@
    "inviato": "Nessun PDF: comunica di aver già rilasciato il 30/11 un certificato di stipendio per un'altra finanziaria, già in possesso della lavoratrice.",
    "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; CDS richiesto il 26/11/2026, sollecito del 01/12/2026.",
    "da_decidere": "Chiedere il CDS direttamente alla cliente e valutare il rischio concorrenza (altra finanziaria)."
+  },
+  {
+   "id": "1a236a78c3742b40",
+   "data_invio": "2026-12-02T12:08:00Z",
+   "ricevuta": "02/12/2026 ore 12:58",
+   "azienda": "Reload SpA",
+   "mittente": "reloadspa@legalmail.it",
+   "rif": "Pratica CRM 12x6520784",
+   "oggetto": "RE: [cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Risposta al sollecito CDS senza testo proprio, con un PDF dal nome generico (scansione): non è chiaro se sia il certificato di stipendio compilato (non aperto).",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; CDS richiesto 15/11/2026, sollecito 01/12/2026, rientro CDS vuoto.",
+   "da_decidere": "Aprire il PDF: se è il CDS compilato registrare il rientro al 02/12/2026 e allegarlo, altrimenti ricontattare l'azienda."
+  },
+  {
+   "id": "1a236a798f04cb6c",
+   "data_invio": "2026-12-02T12:08:02Z",
+   "ricevuta": "02/12/2026 ore 12:23",
+   "azienda": "HR Special SpA",
+   "mittente": "hrspecialspa@legalmail.it",
+   "rif": "Pratica CRM 12x6480191",
+   "oggetto": "[cliente] - CERTIFICATO DI STIPENDIO",
+   "inviato": "PEC senza testo e senza PDF visibile (solo file tecnici PEC): il certificato di stipendio potrebbe non essere stato allegato o non essere leggibile.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; CDS richiesto 13/11/2026, sollecito 01/12/2026, rientro CDS vuoto.",
+   "da_decidere": "Verificare la PEC originale nella casella PEC: se il CDS c'è registrare il rientro, altrimenti chiedere all'azienda di reinviarlo."
+  },
+  {
+   "id": "1a236a7a2a0202b3",
+   "data_invio": "2026-12-02T12:08:05Z",
+   "ricevuta": "02/12/2026 ore 12:29",
+   "azienda": "R.I. SpA - Modular Building Systems",
+   "mittente": "r.i.spa@legalmail.it",
+   "rif": "Contratto 291869",
+   "oggetto": "Re: POSTA CERTIFICATA: Re: POSTA CERTIFICATA: Finanziamento 291869 [cliente] Cessione del Quinto dello Stipendio",
+   "inviato": "Nessun PDF: dopo la presa d'atto delle 11:22 (non sottoscrive benestare), su nostra richiesta conferma che avvierà la trattenuta dalla mensilità di gennaio.",
+   "stato_crm": "Deliberata - Stato 30, attributo Notificata, data benestare vuota (non in Liquidata Stato 60).",
+   "da_decidere": "Valutare se presa d'atto e conferma trattenuta via PEC bastano al mandante al posto del benestare firmato; in tal caso registrare il rientro a mano."
+  },
+  {
+   "id": "1a236a7ab07f724f",
+   "data_invio": "2026-12-02T12:08:07Z",
+   "ricevuta": "02/12/2026 ore 12:57",
+   "azienda": "RCK Chemicals Srl",
+   "mittente": "rck-chemicals@pec.it",
+   "rif": "Pratica CRM 12x6565494",
+   "oggetto": "Re:[cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Nessun allegato: risponde al sollecito dicendo che il legale rappresentante è fuori Italia e rientra domani.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; CDS richiesto 23/11/2026, sollecito 01/12/2026, rientro CDS vuoto.",
+   "da_decidere": "Nulla di urgente: attendere il CDS nei prossimi giorni ed eventualmente risollecitare."
   }
  ]
 }

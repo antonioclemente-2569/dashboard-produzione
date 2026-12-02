@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-02",
- "aggiornato": "15:21",
+ "aggiornato": "16:22",
  "pec": [
   {
    "id": "1a232929deb2b3a1",
@@ -313,6 +313,30 @@
    "inviato": "Risposta al sollecito CDS con codice ticket, senza testo leggibile e senza PDF: sembra una presa in carico automatica, nessun certificato rientrato.",
    "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; CDS richiesto 27/11/2026, sollecito 02/12/2026, rientro CDS vuoto.",
    "da_decidere": "Aprire la PEC per verificarne il contenuto e restare in attesa del certificato (eventualmente rispondere citando il codice ticket)."
+  },
+  {
+   "id": "1a2374b6ad575624",
+   "data_invio": "2026-12-02T15:06:59Z",
+   "ricevuta": "02/12/2026 ore 15:58",
+   "azienda": "UDOR SPA",
+   "mittente": "udor-spa@pec.it",
+   "rif": "Pratica CRM 12x6566090",
+   "oggetto": "R: RICHIESTA INTEGRAZIONE CERTIFICATO DI STIPENDIO [cliente]",
+   "inviato": "Risposta alla nostra richiesta di integrazione CDS, senza PDF: l'azienda non accetta delegazioni di pagamento in affiancamento alla cessione in essere.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa Prev; CDS richiesto 23/11/2026, sollecito 30/11/2026, rientro CDS registrato 30/11/2026.",
+   "da_decidere": "Delega non accettata dall'azienda: valutare un'altra soluzione o l'archiviazione e aggiornare pratica e cliente."
+  },
+  {
+   "id": "1a2374b793b56870",
+   "data_invio": "2026-12-02T15:07:02Z",
+   "ricevuta": "02/12/2026 ore 15:16",
+   "azienda": "RTB House",
+   "mittente": "rtbhouse.italy@pec.it",
+   "rif": "Pratica CRM 12x6569600",
+   "oggetto": "Re:[cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Risposta al sollecito CDS senza allegati: il dipendente avrebbe comunicato all'azienda che il certificato non è più necessario.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo Prev da Vendere; CDS richiesto 25/11/2026, sollecito 02/12/2026, rientro CDS vuoto.",
+   "da_decidere": "Verificare con il cliente se rinuncia alla pratica (eventuale archiviazione) o se va richiesto di nuovo il CDS."
   }
  ]
 }

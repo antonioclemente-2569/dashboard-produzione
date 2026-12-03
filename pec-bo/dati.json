@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-03",
- "aggiornato": "10:21",
+ "aggiornato": "11:21",
  "pec": [
   {
    "id": "1a237832c86a1a35",
@@ -73,6 +73,18 @@
    "inviato": "Solo testo, nessun PDF: risponde alla nostra richiesta di integrazione CDS del 02/12 confermando che accetta la delegazione di pagamento accanto alla cessione del quinto in essere.",
    "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa Prev; CDS richiesto 01/12/2026 e già rientrato il 02/12/2026.",
    "da_decidere": "Registrare sulla pratica che l'azienda accetta la delegazione di pagamento (integrazione al CDS) e procedere con preventivo/invio al mandante."
+  },
+  {
+   "id": "1a23b5f1d1bc949b",
+   "data_invio": "2026-12-03T10:06:58Z",
+   "ricevuta": "03/12/2026 ore 11:01",
+   "azienda": "DPA SERVICE SRL",
+   "mittente": "dpaservicesrl@legalmail.it",
+   "rif": "Pratica CRM 12x5621349",
+   "oggetto": "RE: RICHIESTA INTEGRAZIONE CERTIFICATO DI STIPENDIO [cliente]",
+   "inviato": "Risposta alla nostra richiesta di integrazione sulla delegazione di pagamento: testo non leggibile in chiaro e nessun PDF dell'azienda, solo file tecnici PEC.",
+   "stato_crm": "Da ripresentare, attributo Archiviata; CDS richiesto 23/11/2026, sollecito 01/12/2026, CDS già rientrato il 01/12/2026.",
+   "da_decidere": "Aprire la PEC e leggere la risposta sull'accettazione della delegazione di pagamento; valutare se riprendere la pratica archiviata."
   }
  ]
 }

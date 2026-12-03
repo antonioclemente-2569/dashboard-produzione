@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-03",
- "aggiornato": "13:21",
+ "aggiornato": "14:22",
  "pec": [
   {
    "id": "1a237832c86a1a35",
@@ -145,6 +145,30 @@
    "inviato": "Solo testo, nessun PDF: risponde alla nostra richiesta del 02/12 dichiarando che non accetta delegazioni di pagamento.",
    "stato_crm": "Da Inviare al mandante Stato 0, attributo Prev da Vendere; CDS già rientrato il 27/11/2026.",
    "da_decidere": "L'azienda rifiuta la delegazione di pagamento accanto alla cessione: informare il Credit Manager e decidere come procedere (solo cessione o altra soluzione)."
+  },
+  {
+   "id": "1a23c0430b1250fa",
+   "data_invio": "2026-12-03T13:07:17Z",
+   "ricevuta": "03/12/2026 ore 13:32",
+   "azienda": "STELLANTIS EUROPE SPA (FCA Services)",
+   "mittente": "fcaservices.cessionequinto@pec.fcagroup.com",
+   "rif": "Pratica CRM 12x6521684",
+   "oggetto": "AutoReply [[cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO]",
+   "inviato": "Solo una risposta automatica (AutoReply) al nostro sollecito del certificato di stipendio, nessun PDF dell'azienda: non è un rientro del CDS.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; CDS richiesto 17/11/2026, sollecito 03/12/2026, rientro CDS vuoto.",
+   "da_decidere": "Nessuna azione sul CRM: continuare ad attendere il CDS e, se serve, verificare il canale corretto indicato nella risposta automatica."
+  },
+  {
+   "id": "1a23c04386825f43",
+   "data_invio": "2026-12-03T13:07:19Z",
+   "ricevuta": "03/12/2026 ore 13:10",
+   "azienda": "P & G TRASPORTI SRL",
+   "mittente": "pgtrasportisrl@legalmail.it",
+   "rif": "Pratica CRM 12x6318560",
+   "oggetto": "RE: [cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Risposta (RE:) al nostro sollecito senza testo proprio e senza PDF dell'azienda, solo allegati tecnici e la nostra richiesta: non è un rientro del CDS.",
+   "stato_crm": "Ritirata dal cliente Pre Stato 5, attributo Archiviata; CDS richiesto 09/10/2026, sollecito 02/11/2026.",
+   "da_decidere": "Pratica ritirata/archiviata: valutare se rispondere all'azienda che il certificato non serve più o se la risposta è incompleta."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-03",
- "aggiornato": "15:22",
+ "aggiornato": "17:21",
  "pec": [
   {
    "id": "1a237832c86a1a35",
@@ -181,6 +181,18 @@
    "inviato": "Testo che, come da accordi telefonici, trasmette l'attestato di servizio del dipendente, con un PDF allegato (non aperto).",
    "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; richiesta e rientro CDS vuoti; c'è una pratica precedente 12x5732114 già Liquidata Stato 60.",
    "da_decidere": "Verificare se l'attestato di servizio vale come certificato di stipendio per la nuova pratica e, se sì, registrare a mano il rientro CDS."
+  },
+  {
+   "id": "1a23ca8c16b23c3f",
+   "data_invio": "2026-12-03T16:07:02Z",
+   "ricevuta": "03/12/2026 ore 17:04",
+   "azienda": "Bertani Remo di Silvio Bertani & C Srl",
+   "mittente": "bertaniremo@pec.it",
+   "rif": "Contratto 240686",
+   "oggetto": "[cliente] - BERTANI REMO DI SILVIO BERTANI & C SRL - CESSIONE COFIDIS 240686",
+   "inviato": "Comunicazione (anche a Cofidis), senza PDF: il dipendente si è dimesso con ultimo giorno 18/12/2026; con il cedolino di dicembre l'azienda applicherà quanto previsto dall'atto per la cessazione.",
+   "stato_crm": "Pratica 12x2406636 in Liquidata Stato 60, attributo Perfezionata, benestare rientrato 08/11/2023; altra pratica 12x4137177 dello stesso cliente Da ripresentare (ASSEGNATO AI).",
+   "da_decidere": "Gestire la cessazione del rapporto (comunicazione a Cofidis, verifica capienza TFR e residuo) e valutare l'impatto sulla pratica Da ripresentare 12x4137177."
   }
  ]
 }

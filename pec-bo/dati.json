@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-03",
- "aggiornato": "08:21",
+ "aggiornato": "09:21",
  "pec": [
   {
    "id": "1a237832c86a1a35",
@@ -37,6 +37,30 @@
    "inviato": "Testo \"si prega di prendere visione di quanto allegato\" con un PDF che dal titolo è uno stato di servizio, non un certificato di stipendio (non aperto).",
    "stato_crm": "Da ripresentare, attributo Archiviata; CDS richiesto 29/11/2026, rientro CDS vuoto.",
    "da_decidere": "Pratica archiviata: valutare se riattivarla e se lo stato di servizio basta come CDS, oppure archiviare il documento."
+  },
+  {
+   "id": "1a23af134cff787d",
+   "data_invio": "2026-12-03T08:06:55Z",
+   "ricevuta": "03/12/2026 ore 09:05",
+   "azienda": "GDO GROUP S.R.L.",
+   "mittente": "gdogroup-srl@pec.it",
+   "rif": "Pratica CRM 12x5520240",
+   "oggetto": "R: Sollecito urgente rilascio atto di benestare – Pratica 292192 [cliente]",
+   "inviato": "Risposta al nostro sollecito del 30/11 con testo \"in allegato l'atto di benestare richiesto\" e un PDF allegato (non aperto).",
+   "stato_crm": "Deliberata - Stato 30, attributo Notificata, data benestare vuota; l'automatismo registra il benestare solo su pratiche in Liquidata Stato 60.",
+   "da_decidere": "Verificare il PDF e, se è il benestare firmato senza riserve, registrare a mano il rientro (data 03/12/2026, allegato in cartella BEN), valutando lo stato pratica."
+  },
+  {
+   "id": "1a23af13cc7aa814",
+   "data_invio": "2026-12-03T08:06:58Z",
+   "ricevuta": "03/12/2026 ore 08:40",
+   "azienda": "GIULIO BARBIERI S.R.L.",
+   "mittente": "amministrazione@pec.giuliobarbieri.it",
+   "rif": "Pratica CRM 12x6580371",
+   "oggetto": "Re: POSTA CERTIFICATA: RICHIESTA INTEGRAZIONE CERTIFICATO DI STIPENDIO [cliente]",
+   "inviato": "Solo testo, nessun PDF: risponde alla nostra richiesta di integrazione CDS del 02/12 confermando che può procedere con la delegazione di pagamento, come sul finanziamento in essere.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa Prev; CDS richiesto 30/11/2026 e già rientrato il 02/12/2026.",
+   "da_decidere": "Valutare se la conferma dell'azienda basta come integrazione al CDS per procedere con la delegazione di pagamento e, se sì, aggiornare la pratica."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-03",
- "aggiornato": "14:22",
+ "aggiornato": "15:22",
  "pec": [
   {
    "id": "1a237832c86a1a35",
@@ -169,6 +169,18 @@
    "inviato": "Risposta (RE:) al nostro sollecito senza testo proprio e senza PDF dell'azienda, solo allegati tecnici e la nostra richiesta: non è un rientro del CDS.",
    "stato_crm": "Ritirata dal cliente Pre Stato 5, attributo Archiviata; CDS richiesto 09/10/2026, sollecito 02/11/2026.",
    "da_decidere": "Pratica ritirata/archiviata: valutare se rispondere all'azienda che il certificato non serve più o se la risposta è incompleta."
+  },
+  {
+   "id": "1a23c3adbe9320f5",
+   "data_invio": "2026-12-03T14:06:59Z",
+   "ricevuta": "03/12/2026 ore 14:58",
+   "azienda": "Arma dei Carabinieri",
+   "mittente": "srm27257@pec.carabinieri.it",
+   "rif": "Pratica CRM 12x6612698",
+   "oggetto": "Fwd: POSTA CERTIFICATA: trasmissione attestato di servizio [cliente]",
+   "inviato": "Testo che, come da accordi telefonici, trasmette l'attestato di servizio del dipendente, con un PDF allegato (non aperto).",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; richiesta e rientro CDS vuoti; c'è una pratica precedente 12x5732114 già Liquidata Stato 60.",
+   "da_decidere": "Verificare se l'attestato di servizio vale come certificato di stipendio per la nuova pratica e, se sì, registrare a mano il rientro CDS."
   }
  ]
 }

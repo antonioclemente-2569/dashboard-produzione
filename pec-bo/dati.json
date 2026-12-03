@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-03",
- "aggiornato": "12:21",
+ "aggiornato": "13:21",
  "pec": [
   {
    "id": "1a237832c86a1a35",
@@ -109,6 +109,42 @@
    "inviato": "Risposta senza testo proprio visibile alla nostra richiesta sull'accettazione della delegazione di pagamento; nessun PDF dell'azienda, solo allegati tecnici.",
    "stato_crm": "Unica pratica collegata all'azienda: 12x6599705, Da ripresentare, attributo Archiviata, CDS rientrato il 30/11/2026.",
    "da_decidere": "Aprire la PEC per verificare l'eventuale risposta non leggibile in automatico e, se serve, sollecitare la risposta sull'accettazione della delegazione."
+  },
+  {
+   "id": "1a23bcd3c821092b",
+   "data_invio": "2026-12-03T12:07:15Z",
+   "ricevuta": "03/12/2026 ore 12:47",
+   "azienda": "Gruppo Negozi srl",
+   "mittente": "grupponegozi@legalmail.it",
+   "rif": "Pratica CRM 12x6604368",
+   "oggetto": "RE: CERTIFICATO DI STIPENDIO vs dipendente [cliente]",
+   "inviato": "Risposta alla nostra richiesta CDS, senza testo proprio, con allegato un certificato di stipendio in PDF (non aperto).",
+   "stato_crm": "Da ripresentare, attributo Archiviata; CDS richiesto 30/11/2026, rientro non registrato; CF non valorizzato in anagrafica.",
+   "da_decidere": "Pratica archiviata: valutare se riattivarla (o aprirne una nuova) e registrare a mano il CDS rientrato con l'allegato."
+  },
+  {
+   "id": "1a23bcd45cc82c4b",
+   "data_invio": "2026-12-03T12:07:17Z",
+   "ricevuta": "03/12/2026 ore 12:29",
+   "azienda": "ATM",
+   "mittente": "atmspa@atmpec.it",
+   "rif": "Contratto 292060",
+   "oggetto": "59408/2026 - Cessione del quinto dello stipendio [cliente] contratto N. 292060",
+   "inviato": "PEC con protocollo ATM 59408/2026, nessun testo, un PDF allegato (non aperto).",
+   "stato_crm": "Pratica 12x6038060 in Liquidata Stato 60, attributo Perfezionata; CDS rientrato 24/11/2026 e benestare già registrato il 30/11/2026.",
+   "da_decidere": "Aprire il PDF e verificare se è un duplicato del benestare o una comunicazione aggiuntiva (rettifica, riserve) e se va allegato alla pratica."
+  },
+  {
+   "id": "1a23bcd4da877c4a",
+   "data_invio": "2026-12-03T12:07:20Z",
+   "ricevuta": "03/12/2026 ore 12:24",
+   "azienda": "GLOBAL POST S.R.L.",
+   "mittente": "globalpost@pec.it",
+   "rif": "Pratica CRM 12x6564309",
+   "oggetto": "Re:RICHIESTA INTEGRAZIONE CERTIFICATO DI STIPENDIO [cliente]",
+   "inviato": "Solo testo, nessun PDF: risponde alla nostra richiesta del 02/12 dichiarando che non accetta delegazioni di pagamento.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo Prev da Vendere; CDS già rientrato il 27/11/2026.",
+   "da_decidere": "L'azienda rifiuta la delegazione di pagamento accanto alla cessione: informare il Credit Manager e decidere come procedere (solo cessione o altra soluzione)."
   }
  ]
 }

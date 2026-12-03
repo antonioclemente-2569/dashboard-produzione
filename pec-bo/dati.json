@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-03",
- "aggiornato": "11:21",
+ "aggiornato": "12:21",
  "pec": [
   {
    "id": "1a237832c86a1a35",
@@ -85,6 +85,30 @@
    "inviato": "Risposta alla nostra richiesta di integrazione sulla delegazione di pagamento: testo non leggibile in chiaro e nessun PDF dell'azienda, solo file tecnici PEC.",
    "stato_crm": "Da ripresentare, attributo Archiviata; CDS richiesto 23/11/2026, sollecito 01/12/2026, CDS già rientrato il 01/12/2026.",
    "da_decidere": "Aprire la PEC e leggere la risposta sull'accettazione della delegazione di pagamento; valutare se riprendere la pratica archiviata."
+  },
+  {
+   "id": "1a23b96cd599be04",
+   "data_invio": "2026-12-03T11:07:48Z",
+   "ricevuta": "03/12/2026 ore 12:00",
+   "azienda": "Bormioli Pharma Spa",
+   "mittente": "personale@pec.bormiolipharma.com",
+   "rif": "Contratto 292237",
+   "oggetto": "Finanziamento 292237 [cliente] Cessione del Quinto dello Stipendio",
+   "inviato": "Un PDF presentato come atto di benestare (non aperto); l'azienda indica le rate della cessione precedente e resta in attesa della conferma della sua estinzione.",
+   "stato_crm": "Pratica 12x6451422 in Deliberata - Stato 30, attributo Notificata, data benestare vuota; non in Liquidata Stato 60, quindi nessuna registrazione automatica.",
+   "da_decidere": "Inviare all'azienda la conferma dell'estinzione della cessione precedente e valutare se registrare a mano il benestare (verificando il PDF) quando la pratica sarà in Stato 60."
+  },
+  {
+   "id": "1a23b96dab62d2b5",
+   "data_invio": "2026-12-03T11:07:51Z",
+   "ricevuta": "03/12/2026 ore 11:53",
+   "azienda": "ANGELINI PROFESSIONAL S.R.L.",
+   "mittente": "angelini.professional@legalmail.it",
+   "rif": "Pratica non individuata",
+   "oggetto": "RE: RICHIESTA INTEGRAZIONE CERTIFICATO DI STIPENDIO SRL",
+   "inviato": "Risposta senza testo proprio visibile alla nostra richiesta sull'accettazione della delegazione di pagamento; nessun PDF dell'azienda, solo allegati tecnici.",
+   "stato_crm": "Unica pratica collegata all'azienda: 12x6599705, Da ripresentare, attributo Archiviata, CDS rientrato il 30/11/2026.",
+   "da_decidere": "Aprire la PEC per verificare l'eventuale risposta non leggibile in automatico e, se serve, sollecitare la risposta sull'accettazione della delegazione."
   }
  ]
 }

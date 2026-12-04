@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-04",
- "aggiornato": "13:20",
+ "aggiornato": "14:20",
  "pec": [
   {
    "id": "1a2408567ede23b2",
@@ -49,6 +49,18 @@
    "inviato": "Solo testo, nessun PDF: per privacy non fornisce informazioni su provvedimenti disciplinari; conferma solo dati oggettivi previa autorizzazione del dipendente.",
    "stato_crm": "Esaminata - Stato 15 / In Istruttoria.",
    "da_decidere": "Procedere con l'istruttoria senza l'informazione sui provvedimenti disciplinari oppure chiedere al cliente un'autorizzazione o altra documentazione."
+  },
+  {
+   "id": "1a2412951e86ad36",
+   "data_invio": "2026-12-04T13:05:56Z",
+   "ricevuta": "04/12/2026 ore 13:32",
+   "azienda": "FCA Services / Stellantis",
+   "mittente": "fcaservices.cessionequinto@pec.fcagroup.com",
+   "rif": "Pratica CRM 12x6521684",
+   "oggetto": "Fwd: POSTA CERTIFICATA: AutoReply [[cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO]",
+   "inviato": "Solo una risposta automatica al nostro sollecito di rilascio del certificato di stipendio, nessun PDF: il certificato non è rientrato.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo In Attesa CDS; CDS richiesto il 17/11/2026 e sollecitato il 04/12/2026, rientro CDS vuoto.",
+   "da_decidere": "Nessuna azione sul CRM: verificare il testo della risposta automatica (canali o tempi indicati da FCA) e attendere il certificato o ri-sollecitare."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-04",
- "aggiornato": "16:21",
+ "aggiornato": "17:20",
  "pec": [
   {
    "id": "1a2408567ede23b2",
@@ -109,6 +109,18 @@
    "inviato": "Risposta alla nostra richiesta del 02/12/2026 di conteggio di estinzione, con un PDF del conteggio saldi; non è un CDS né un benestare.",
    "stato_crm": "Deliberata Stato 30 / Notificata.",
    "da_decidere": "Verificare il conteggio di estinzione IFIS e caricarlo in pratica o inoltrarlo per l'estinzione."
+  },
+  {
+   "id": "1a241ce9ba840de6",
+   "data_invio": "2026-12-04T16:06:28Z",
+   "ricevuta": "04/12/2026 ore 16:47",
+   "azienda": "Andromeda Rail S.p.A.",
+   "mittente": "andromedapartners@pec.it",
+   "rif": "Pratica CRM 12x6554347",
+   "oggetto": "R: RICHIESTA INTEGRAZIONI DI CERTIFICATO DI STIPENDIO DEL VOSTRO DIPENDENTE [cliente]",
+   "inviato": "Risposta alla nostra richiesta di integrazioni del 26/11: conferma un altro finanziamento attivo, allega il relativo contratto e due PDF di PEC, e dichiara di non accettare deleghe di pagamento.",
+   "stato_crm": "Da Inviare al mandante Stato 0, attributo Prev da Vendere; CDS richiesto e rientrato il 24/11/2026.",
+   "da_decidere": "Verificare dal contratto allegato decorrenza e durata della trattenuta in corso e rivalutare il preventivo (solo cessione del quinto, niente delega)."
   }
  ]
 }

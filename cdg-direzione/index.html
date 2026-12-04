@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cruscotto controllo di gestione · Direzione</title><style>
+  html, body { margin: 0; background: #000; }
+  .ae {
+    --ae-red: #E50041; --ae-yellow: #FFC400; --ae-burg: #66153A; --ae-green: #3DDC97;
+    --ae-bg: #000; --ae-panel: #121212; --ae-line: #2e2e2e; --ae-fg: #fff; --ae-muted: #b8b8b8; --ae-bud: #5a5a5a;
+    background: var(--ae-bg); color: var(--ae-fg); font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.45;
+    font-variant-numeric: tabular-nums; padding-block: clamp(20px, 4vw, 40px) 40px; padding-inline: clamp(16px, 4vw, 40px);
+    display: flex; flex-direction: column; gap: 32px; min-height: 100vh; box-sizing: border-box;
+  }
+  .ae-head { display: flex; flex-direction: column; gap: 10px; border-bottom: 4px solid var(--ae-red); padding-bottom: 20px; }
+  .ae-headrow { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; }
+  .ae-brand { font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ae-yellow); margin: 0; }
+  .ae-title { font-size: clamp(26px, 5vw, 40px); font-weight: 700; line-height: 1.1; margin: 0; }
+  .ae-period { color: var(--ae-muted); font-size: 13px; margin: 0; }
+  .ae-h2 { font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ae-muted); margin: 0 0 14px; }
+  .ae-sel { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--ae-muted); }
+  .ae-sel select { background: var(--ae-panel); color: var(--ae-fg); border: 1px solid var(--ae-line); border-radius: 4px; padding: 8px 10px; font: inherit; font-size: 14px; }
+  .ae-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+  .ae-card { background: var(--ae-panel); border: 1px solid var(--ae-line); border-radius: 6px; padding: 20px; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+  .ae-card.is-key { background: var(--ae-red); border-color: var(--ae-red); }
+  .ae-card-label { font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin: 0; }
+  .ae-big { font-size: clamp(26px, 4.2vw, 36px); font-weight: 700; line-height: 1; display: block; }
+  .ae-pairs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0; }
+  .ae-pairs dt { font-size: 12px; color: var(--ae-muted); }
+  .ae-card.is-key .ae-pairs dt { color: #ffd9e3; }
+  .ae-pairs dd { margin: 2px 0 0; font-size: 17px; font-weight: 700; }
+  .pos { color: var(--ae-green); } .neg { color: #ff6b8b; }
+  .ae-card.is-key .pos, .ae-card.is-key .neg { color: #fff; }
+  .ae-charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 14px; }
+  .ae-chart { background: var(--ae-panel); border: 1px solid var(--ae-line); border-radius: 6px; padding: 18px; }
+  .ae-chart h3 { margin: 0 0 4px; font-size: 14px; }
+  .ae-legend { display: flex; gap: 16px; font-size: 12px; color: var(--ae-muted); margin: 0 0 10px; }
+  .ae-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+  .ae-chart svg { width: 100%; height: auto; display: block; }
+  .ae-table-wrap { overflow-x: auto; }
+  .ae-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .ae-table th { text-align: right; font-size: 12px; font-weight: 700; color: var(--ae-muted); padding: 8px 10px; border-bottom: 1px solid var(--ae-line); white-space: nowrap; }
+  .ae-table th.grp { text-align: center; color: var(--ae-yellow); border-bottom: 1px solid var(--ae-burg); }
+  .ae-table td { text-align: right; padding: 9px 10px; border-bottom: 1px solid var(--ae-line); white-space: nowrap; }
+  .ae-table th:first-child, .ae-table td:first-child { text-align: left; padding-left: 0; white-space: normal; min-width: 210px; }
+  .ae-table tr.t td { font-weight: 700; border-top: 1px solid #555; }
+  .ae-table tr.m td { font-weight: 700; color: var(--ae-yellow); }
+  .ae-table tr.p td, .ae-table tr.memo td, .ae-table tr.k td { color: var(--ae-muted); font-style: italic; }
+  .ae-table tr.sec td { padding-top: 18px; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ae-muted); border-bottom: none; }
+  .ae-table td.sep, .ae-table th.sep { border-left: 1px solid var(--ae-line); }
+  .ae-bars { display: flex; flex-direction: column; gap: 10px; }
+  .ae-bar { display: grid; grid-template-columns: minmax(160px, 260px) 1fr 140px; align-items: center; gap: 12px; font-size: 14px; }
+  .ae-bar .trk { background: #1d1d1d; height: 12px; border-radius: 2px; overflow: hidden; }
+  .ae-bar .fil { background: var(--ae-yellow); height: 100%; }
+  .ae-bar .val { text-align: right; color: var(--ae-muted); }
+  .ae-src { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+  .ae-src .ae-card { gap: 6px; padding: 16px; }
+  .ae-src .st { font-size: 13px; }
+  .ok { color: var(--ae-green); } .ko { color: var(--ae-yellow); }
+  .ae-note { font-size: 12px; color: var(--ae-muted); margin: 10px 0 0; max-width: 980px; }
+  /* login */
+  .ae-lock { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box; }
+  .ae-lock form { background: var(--ae-panel); border: 1px solid var(--ae-line); border-top: 4px solid var(--ae-red); border-radius: 6px; padding: 32px; width: 100%; max-width: 380px; display: flex; flex-direction: column; gap: 16px; }
+  .ae-lock h1 { margin: 0; font-size: 24px; }
+  .ae-lock input { background: #000; color: #fff; border: 1px solid var(--ae-line); border-radius: 4px; padding: 12px; font-size: 16px; }
+  .ae-lock button { background: var(--ae-red); color: #fff; border: 0; border-radius: 4px; padding: 12px; font-size: 15px; font-weight: 700; cursor: pointer; }
+  .ae-lock label { font-size: 13px; color: var(--ae-muted); display: flex; gap: 8px; align-items: center; }
+  .ae-err { color: #ff6b8b; font-size: 13px; margin: 0; min-height: 1.2em; }
+</style></head><body>
+<div class="ae" id="app">
+  <div class="ae-lock" id="lock"><form id="f" autocomplete="on">
+    <p class="ae-brand">Aessefin Prestiti 24/7</p>
+    <h1>Controllo di gestione</h1>
+    <input type="password" id="pw" placeholder="Password" autocomplete="current-password" required autofocus>
+    <label><input type="checkbox" id="rem"> Ricorda su questo dispositivo</label>
+    <button type="submit">Entra</button>
+    <p class="ae-err" id="err"></p>
+  </form></div>
+</div>
+<script id="payload" type="application/json">{"v": 1, "n": 310000, "s": "E5TIA5/n6kFgm7BUZxrEPQ==", "iv": "YvBVxiE8T7AsLfpr", "ct": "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"}</script>
+<script>
+(function () {
+  var MESI = ['Gennaio','Febbraio','Marzo','Aprile','Maggio','Giugno','Luglio','Agosto','Settembre','Ottobre','Novembre','Dicembre'];
+  var MS = ['Gen','Feb','Mar','Apr','Mag','Giu','Lug','Ago','Set','Ott','Nov','Dic'];
+  var KEYNAME = 'cdg-direzione-k';
+  var D = null, sel = null, rawKey = null;
+  function b64(s) { return Uint8Array.from(atob(s), function (c) { return c.charCodeAt(0); }); }
+  function deriveRaw(pw, p) {
+    return crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveBits'])
+      .then(function (k) { return crypto.subtle.deriveBits({ name: 'PBKDF2', salt: b64(p.s), iterations: p.n, hash: 'SHA-256' }, k, 256); });
+  }
+  function decrypt(raw, p) {
+    return crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt'])
+      .then(function (k) { return crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64(p.iv) }, k, b64(p.ct)); })
+      .then(function (buf) { return JSON.parse(new TextDecoder().decode(buf)); });
+  }
+  function toHex(buf) { return Array.from(new Uint8Array(buf)).map(function (b) { return b.toString(16).padStart(2, '0'); }).join(''); }
+  function fromHex(h) { return new Uint8Array(h.match(/../g).map(function (x) { return parseInt(x, 16); })).buffer; }
+  function payload(doc) { return JSON.parse((doc || document).getElementById('payload').textContent); }
+
+  function th(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }
+  function eur(v) { if (v == null) return ''; if (Math.abs(v) < 0.5) return '-'; var s = th(Math.round(Math.abs(v))) + ' €'; return v < 0 ? '(' + s + ')' : s; }
+  function pct(v) { if (v == null) return ''; if (Math.abs(v) < 0.00005) return '-'; var s = (Math.abs(v) * 100).toLocaleString('it-IT', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + '%'; return v < 0 ? '(' + s + ')' : s; }
+  function sum(a, n) { var t = 0; for (var i = 0; i < n; i++) t += a[i] || 0; return t; }
+  function row(l) { for (var i = 0; i < D.righe.length; i++) if (D.righe[i].l === l) return D.righe[i]; }
+  function good(t, d) { if (d == null || Math.abs(d) < 0.5) return ''; var up = (t === 'c' || t === 'ct') ? d < 0 : d > 0; return up ? 'pos' : 'neg'; }
+
+  // valori per riga: mese m, progressivo fino a m, anno, forecast
+  function calc(r, m) {
+    var n = D.chiusura;
+    var o = { mb: r.b[m - 1], mc: m <= n ? r.c[m - 1] : null, pb: sum(r.b, m), pc: sum(r.c, Math.min(m, n)), ab: sum(r.b, 12), fc: sum(r.c, n) + r.b.slice(n).reduce(function (a, x) { return a + (x || 0); }, 0) };
+    return o;
+  }
+  function ratio(num, den, m) {
+    var a = calc(row(num), m), b = calc(row(den), m), f = function (x, y) { return y ? x / y : 0; };
+    return { mb: f(a.mb, b.mb), mc: a.mc == null ? null : f(a.mc, b.mc), pb: f(a.pb, b.pb), pc: f(a.pc, b.pc), ab: f(a.ab, b.ab), fc: f(a.fc, b.fc) };
+  }
+  function vals(r, m) {
+    if (r.l === 'EBITDA %') return ratio('EBITDA', 'Totale ricavi', m);
+    if (r.l === 'EBIT %') return ratio('EBIT', 'Totale ricavi', m);
+    if (r.l.indexOf('Redditivit') === 0) return ratio('Totale ricavi', 'Montante liquidato', m);
+    return calc(r, m);
+  }
+
+  function card(label, key, isKey, extra) {
+    var v = calc(row(key), sel), d = v.pc - v.pb, dp = v.pb ? d / v.pb : 0, cls = good(row(key).t, d);
+    return '<article class="ae-card' + (isKey ? ' is-key' : '') + '"><p class="ae-card-label">' + label + '</p><b class="ae-big">' + eur(v.pc) + '</b>' +
+      '<dl class="ae-pairs"><div><dt>Budget</dt><dd>' + eur(v.pb) + '</dd></div><div><dt>Scostamento</dt><dd class="' + cls + '">' + eur(d) + ' · ' + pct(dp) + '</dd></div>' +
+      (extra || '') + '</dl></article>';
+  }
+
+  function chart(title, key, colorC) {
+    var r = row(key), W = 560, H = 230, L = 52, B = 26, T = 10, n = 12;
+    var all = r.b.concat(r.c.slice(0, D.chiusura)).map(function (x) { return x || 0; });
+    var max = Math.max.apply(null, all.concat([1])), min = Math.min.apply(null, all.concat([0]));
+    var step = Math.pow(10, Math.floor(Math.log10(max - min || 1))); var top = Math.ceil(max / step) * step, bot = min < 0 ? Math.floor(min / step) * step : 0;
+    var y = function (v) { return T + (H - T - B) * (top - v) / (top - bot); };
+    var cw = (W - L) / n, bw = cw * 0.34, s = '';
+    for (var g = 0; g <= 4; g++) { var gv = bot + (top - bot) * g / 4; s += '<line x1="' + L + '" x2="' + W + '" y1="' + y(gv) + '" y2="' + y(gv) + '" stroke="#2e2e2e"/><text x="' + (L - 6) + '" y="' + (y(gv) + 4) + '" fill="#b8b8b8" font-size="10" text-anchor="end">' + Math.round(gv / 1000).toLocaleString('it-IT') + 'k</text>'; }
+    for (var i = 0; i < n; i++) {
+      var x0 = L + i * cw + cw * 0.14, b = r.b[i] || 0, c = i < D.chiusura ? (r.c[i] || 0) : null;
+      s += '<rect x="' + x0 + '" y="' + Math.min(y(b), y(0)) + '" width="' + bw + '" height="' + Math.abs(y(b) - y(0)) + '" fill="#5a5a5a"><title>' + MESI[i] + ' budget ' + eur(b) + '</title></rect>';
+      if (c != null) s += '<rect x="' + (x0 + bw + 2) + '" y="' + Math.min(y(c), y(0)) + '" width="' + bw + '" height="' + Math.abs(y(c) - y(0)) + '" fill="' + colorC + '"><title>' + MESI[i] + ' consuntivo ' + eur(c) + '</title></rect>';
+      s += '<text x="' + (L + i * cw + cw / 2) + '" y="' + (H - 8) + '" fill="' + (i + 1 === sel ? '#FFC400' : '#b8b8b8') + '" font-size="11" text-anchor="middle">' + MS[i] + '</text>';
+    }
+    return '<div class="ae-chart"><h3>' + title + '</h3><p class="ae-legend"><span><i style="background:#5a5a5a"></i>Budget</span><span><i style="background:' + colorC + '"></i>Consuntivo</span></p><svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + title + '">' + s + '</svg></div>';
+  }
+
+  function table() {
+    var h = '<table class="ae-table"><thead><tr><th></th><th class="grp sep" colspan="3">' + MESI[sel - 1] + '</th><th class="grp sep" colspan="4">Progressivo gennaio-' + MESI[sel - 1].toLowerCase() + '</th><th class="grp sep" colspan="3">Anno ' + D.anno + '</th></tr>' +
+      '<tr><th>Voce</th><th class="sep">Budget</th><th>Consuntivo</th><th>Δ</th><th class="sep">Budget</th><th>Consuntivo</th><th>Δ</th><th>Δ %</th><th class="sep">Budget</th><th>Forecast</th><th>Δ</th></tr></thead><tbody>';
+    D.righe.forEach(function (r) {
+      if (r.l === 'Provvigioni di collocamento') h += '<tr class="sec"><td colspan="11">Ricavi</td></tr>';
+      if (r.l === 'Costo del personale') h += '<tr class="sec"><td colspan="11">Costi operativi</td></tr>';
+      if (r.l.indexOf('Investimenti') === 0) h += '<tr class="sec"><td colspan="11">Sotto EBITDA e indicatori</td></tr>';
+      var v = vals(r, sel), isP = r.t === 'p', f = isP ? pct : eur;
+      var dm = v.mc == null ? null : v.mc - v.mb, dp = v.pc - v.pb, df = v.fc - v.ab;
+      var cls = r.t === 'rt' || r.t === 'ct' ? 't' : r.t;
+      var gt = isP ? (r.l.indexOf('Redd') === 0 || r.l.indexOf('EBIT') === 0 ? 'r' : r.t) : r.t;
+      h += '<tr class="' + cls + '"><td>' + r.l + '</td><td class="sep">' + f(v.mb) + '</td><td>' + (v.mc == null ? '' : f(v.mc)) + '</td><td class="' + good(gt, dm) + '">' + (dm == null ? '' : f(dm)) + '</td>' +
+        '<td class="sep">' + f(v.pb) + '</td><td>' + f(v.pc) + '</td><td class="' + good(gt, dp) + '">' + f(dp) + '</td><td>' + (isP ? '' : pct(v.pb ? dp / v.pb : 0)) + '</td>' +
+        '<td class="sep">' + f(v.ab) + '</td><td>' + f(v.fc) + '</td><td class="' + good(gt, df) + '">' + f(df) + '</td></tr>';
+    });
+    return h + '</tbody></table>';
+  }
+
+  function costBars() {
+    var ric = calc(row('Totale ricavi'), sel).pc, items = D.righe.filter(function (r) { return r.t === 'c' && r.l !== 'Ammortamenti'; })
+      .map(function (r) { return { l: r.l, v: calc(r, sel).pc }; }).sort(function (a, b) { return b.v - a.v; });
+    var max = Math.max.apply(null, items.map(function (i) { return i.v; }).concat([1]));
+    return '<div class="ae-bars">' + items.map(function (i) {
+      return '<div class="ae-bar"><span>' + i.l + '</span><span class="trk"><span class="fil" style="display:block;width:' + (100 * i.v / max).toFixed(1) + '%"></span></span><span class="val">' + eur(i.v) + ' · ' + pct(ric ? i.v / ric : 0) + '</span></div>';
+    }).join('') + '</div>';
+  }
+
+  function sources() {
+    var c = D.controlli, n = D.chiusura, it = [
+      ['Ricavi OCS', c.ult_ricavi >= n, c.ult_ricavi ? 'caricati fino a ' + MESI[c.ult_ricavi - 1].toLowerCase() : 'nessun dato'],
+      ['Costo del personale', c.ult_personale >= n, c.ult_personale ? 'caricato fino a ' + MESI[c.ult_personale - 1].toLowerCase() : 'nessun dato'],
+      ['Movimenti banca', c.ult_banca >= n, c.ult_banca ? 'caricati fino a ' + MESI[c.ult_banca - 1].toLowerCase() : 'collegamento Make da attivare'],
+      ['Fatture da mappare', c.fatture_da_mappare === 0, c.fatture_da_mappare + ' fornitori senza voce'],
+      ['Uscite banca da mappare', c.banca_da_mappare === 0, c.banca_da_mappare + ' controparti senza voce']];
+    return '<div class="ae-src">' + it.map(function (x) { return '<article class="ae-card"><p class="ae-card-label">' + x[0] + '</p><span class="st ' + (x[1] ? 'ok' : 'ko') + '">' + (x[1] ? '● ' : '○ ') + x[2] + '</span></article>'; }).join('') + '</div>';
+  }
+
+  function render() {
+    var opts = ''; for (var m = 1; m <= D.chiusura; m++) opts += '<option value="' + m + '"' + (m === sel ? ' selected' : '') + '>' + MESI[m - 1] + ' ' + D.anno + '</option>';
+    var e = calc(row('EBITDA'), sel), ep = vals(row('EBITDA %'), sel), fe = calc(row('EBITDA'), 12);
+    document.getElementById('app').innerHTML =
+      '<header class="ae-head"><p class="ae-brand">Aessefin Prestiti 24/7 · Direzione</p><div class="ae-headrow"><h1 class="ae-title">Cruscotto controllo di gestione</h1>' +
+      '<label class="ae-sel">Analisi fino a <select id="m">' + opts + '</select></label></div>' +
+      '<p class="ae-period">Consuntivo chiuso a ' + MESI[D.chiusura - 1].toLowerCase() + ' ' + D.anno + ' · aggiornato il ' + D.agg + '</p></header>' +
+      '<section><h2 class="ae-h2">Progressivo gennaio-' + MESI[sel - 1].toLowerCase() + ' contro budget</h2><div class="ae-cards">' +
+      card('Ricavi', 'Totale ricavi', false) + card('Costi operativi', 'Totale costi', false) +
+      card('EBITDA', 'EBITDA', true, '<div><dt>Margine consuntivo</dt><dd>' + pct(ep.pc) + '</dd></div><div><dt>Margine budget</dt><dd>' + pct(ep.pb) + '</dd></div>') +
+      '<article class="ae-card"><p class="ae-card-label">Forecast EBITDA ' + D.anno + '</p><b class="ae-big">' + eur(fe.fc) + '</b><dl class="ae-pairs"><div><dt>Budget anno</dt><dd>' + eur(fe.ab) + '</dd></div><div><dt>Scostamento</dt><dd class="' + good('m', fe.fc - fe.ab) + '">' + eur(fe.fc - fe.ab) + '</dd></div></dl></article>' +
+      '</div></section>' +
+      '<section><h2 class="ae-h2">Andamento mensile</h2><div class="ae-charts">' + chart('Ricavi per mese', 'Totale ricavi', '#FFC400') + chart('Costi operativi per mese', 'Totale costi', '#E50041') + chart('EBITDA per mese', 'EBITDA', '#3DDC97') + '</div></section>' +
+      '<section><h2 class="ae-h2">Conto economico gestionale</h2><div class="ae-table-wrap">' + table() + '</div>' +
+      '<p class="ae-note">Forecast = consuntivo fino al mese chiuso + budget dei mesi successivi. Software e ITC: 80% capitalizzato (riga memo), 20% costo corrente. Costo del personale ordinario: esclusi TFR liquidati e incentivi all\'esodo.</p></section>' +
+      '<section><h2 class="ae-h2">Peso dei costi sui ricavi, progressivo</h2>' + costBars() + '</section>' +
+      '<section><h2 class="ae-h2">Stato delle fonti dati</h2>' + sources() + (D.note ? '<p class="ae-note">' + D.note + '</p>' : '') + '</section>';
+    document.getElementById('m').addEventListener('change', function (ev) { sel = +ev.target.value; render(); });
+  }
+
+  function open(raw) {
+    return decrypt(raw, payload()).then(function (d) { D = d; if (!sel || sel > D.chiusura) sel = D.chiusura; rawKey = raw; render(); });
+  }
+  function store(raw, remember) { var h = toHex(raw); try { sessionStorage.setItem(KEYNAME, h); if (remember) localStorage.setItem(KEYNAME, h); } catch (e) {} }
+  var saved = null; try { saved = sessionStorage.getItem(KEYNAME) || localStorage.getItem(KEYNAME); } catch (e) {}
+  if (saved) open(fromHex(saved)).catch(function () { try { sessionStorage.removeItem(KEYNAME); localStorage.removeItem(KEYNAME); } catch (e) {} });
+  document.getElementById('f').addEventListener('submit', function (ev) {
+    ev.preventDefault(); var pw = document.getElementById('pw').value, rem = document.getElementById('rem').checked, err = document.getElementById('err');
+    err.textContent = 'Verifica in corso…';
+    deriveRaw(pw, payload()).then(function (raw) { return open(raw).then(function () { store(raw, rem); }); })
+      .catch(function () { err.textContent = 'Password non corretta.'; });
+  });
+  // aggiornamento automatico: se la pagina pubblicata cambia, ricarica i dati cifrati con la stessa chiave
+  setInterval(function () {
+    if (!rawKey) return;
+    fetch(location.pathname + '?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : null; }).then(function (t) {
+      if (!t) return; var d = new DOMParser().parseFromString(t, 'text/html'), np = d.getElementById('payload');
+      if (np && np.textContent !== document.getElementById('payload').textContent) { document.getElementById('payload').textContent = np.textContent; open(rawKey).catch(function () { location.reload(); }); }
+    }).catch(function () {});
+  }, 300000);
+})();
+</script>
+</body></html>

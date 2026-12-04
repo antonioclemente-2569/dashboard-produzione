@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-04",
- "aggiornato": "12:20",
+ "aggiornato": "13:20",
  "pec": [
   {
    "id": "1a2408567ede23b2",
@@ -37,6 +37,18 @@
    "inviato": "Contabile del versamento della rata n.12 (novembre 2026) della cessione del quinto, in PDF; non è un CDS né un benestare.",
    "stato_crm": "Liquidata Stato 60, attributo Perfezionata (benestare 21/11/2025).",
    "da_decidere": "Archiviare la contabile o inoltrarla a Cofidis se necessario; CRM non modificato."
+  },
+  {
+   "id": "1a240f266f178187",
+   "data_invio": "2026-12-04T12:05:57Z",
+   "ricevuta": "04/12/2026 ore 12:27",
+   "azienda": "C.B.H. Città di Bari Hospital S.p.A. - Ufficio del Personale",
+   "mittente": "comunicazioni@pec.cbhspa.it",
+   "rif": "Contratto 292112",
+   "oggetto": "Re:RICHIESTA CHIARIMENTI [cliente] - RISCONTRO",
+   "inviato": "Solo testo, nessun PDF: per privacy non fornisce informazioni su provvedimenti disciplinari; conferma solo dati oggettivi previa autorizzazione del dipendente.",
+   "stato_crm": "Esaminata - Stato 15 / In Istruttoria.",
+   "da_decidere": "Procedere con l'istruttoria senza l'informazione sui provvedimenti disciplinari oppure chiedere al cliente un'autorizzazione o altra documentazione."
   }
  ]
 }

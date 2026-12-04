@@ -1,5 +1,18 @@
 {
  "giorno": "2026-12-04",
- "aggiornato": "08:20",
- "pec": []
+ "aggiornato": "11:20",
+ "pec": [
+  {
+   "id": "1a2408567ede23b2",
+   "data_invio": "2026-12-04T10:06:54Z",
+   "ricevuta": "04/12/2026 ore 10:50",
+   "azienda": "GDO GROUP SRL",
+   "mittente": "gdogroup-srl@pec.it",
+   "rif": "Contratto 292192",
+   "oggetto": "I: Sollecito urgente rilascio atto di benestare – Pratica 292192 [cliente]",
+   "inviato": "Reinoltro della risposta del 03/12 al sollecito benestare, con lo stesso PDF dell'atto di benestare già inviato.",
+   "stato_crm": "Liquidata Stato 60 – attributo \"Richiesta Liquidazione\"; data benestare già valorizzata al 03/12/2026 e documento BENESTARE già presente.",
+   "da_decidere": "Sembra un doppio invio di un benestare già registrato, nessuna azione sul CRM: verificare solo se l'azienda intendeva segnalare altro."
+  }
+ ]
 }

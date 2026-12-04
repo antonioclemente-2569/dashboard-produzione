@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-04",
- "aggiornato": "11:20",
+ "aggiornato": "12:20",
  "pec": [
   {
    "id": "1a2408567ede23b2",
@@ -13,6 +13,30 @@
    "inviato": "Reinoltro della risposta del 03/12 al sollecito benestare, con lo stesso PDF dell'atto di benestare già inviato.",
    "stato_crm": "Liquidata Stato 60 – attributo \"Richiesta Liquidazione\"; data benestare già valorizzata al 03/12/2026 e documento BENESTARE già presente.",
    "da_decidere": "Sembra un doppio invio di un benestare già registrato, nessuna azione sul CRM: verificare solo se l'azienda intendeva segnalare altro."
+  },
+  {
+   "id": "1a240bb8da72804a",
+   "data_invio": "2026-12-04T11:06:02Z",
+   "ricevuta": "04/12/2026 ore 11:17",
+   "azienda": "TAGLIAVINI ALBERTO SRL",
+   "mittente": "tagliavini.alberto@legalmail.it",
+   "rif": "Contratto 290422",
+   "oggetto": "RE: Finanziamento 290422 [cliente] Cessione del Quinto dello Stipendio",
+   "inviato": "Risposta senza testo alla nostra notifica di cessione, con un PDF firmato: dal nome non è certo che sia l'atto di benestare.",
+   "stato_crm": "Deliberata - Stato 30, attributo Notificata, data benestare vuota: rientro benestare non registrato in automatico.",
+   "da_decidere": "Verificare il PDF; se è il benestare sottoscritto senza riserve, registrare il rientro benestare e allegarlo alla pratica (cartella BEN)."
+  },
+  {
+   "id": "1a240bb9588c3036",
+   "data_invio": "2026-12-04T11:06:05Z",
+   "ricevuta": "04/12/2026 ore 11:18",
+   "azienda": "GIVAD S.R.L.",
+   "mittente": "givad.srl@pec.it",
+   "rif": "Contratto 275686",
+   "oggetto": "CONTABILE CESSIONE QUINTO STIPENDIO [cliente] - RATA N.12 NOVEMBRE 2026",
+   "inviato": "Contabile del versamento della rata n.12 (novembre 2026) della cessione del quinto, in PDF; non è un CDS né un benestare.",
+   "stato_crm": "Liquidata Stato 60, attributo Perfezionata (benestare 21/11/2025).",
+   "da_decidere": "Archiviare la contabile o inoltrarla a Cofidis se necessario; CRM non modificato."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "giorno": "2026-12-04",
- "aggiornato": "15:20",
+ "aggiornato": "16:21",
  "pec": [
   {
    "id": "1a2408567ede23b2",
@@ -73,6 +73,42 @@
    "inviato": "Risposta alla nostra richiesta del 03/12 di trasmettere via PEC il certificato di stipendio: allega un certificato di stipendio con delega (forse la nostra copia restituita).",
    "stato_crm": "In Lavorazione - Stato 5, attributo Contratto Firmato; data richiesta CDS e data rientro CDS vuote.",
    "da_decidere": "Verificare il PDF; se è il certificato trasmesso dall'azienda, registrare il rientro CDS al 04/12/2026 e allegarlo alla pratica."
+  },
+  {
+   "id": "1a24197b0c73025b",
+   "data_invio": "2026-12-04T15:06:30Z",
+   "ricevuta": "04/12/2026 ore 15:26",
+   "azienda": "TRANSPORTER LOGISTICA SRL",
+   "mittente": "transporterlogisticasrl@legalmail.it",
+   "rif": "Pratica CRM 12x6598181",
+   "oggetto": "RE: [cliente] SOLLECITO RICHIESTA RILASCIO CERTIFICATO DI STIPENDIO",
+   "inviato": "Risposta al nostro sollecito CDS che riporta solo oggetto e riferimenti del dipendente, senza PDF dell'azienda: il certificato di stipendio non risulta inviato.",
+   "stato_crm": "Da Inviare al mandante Stato 0, In Attesa CDS; CDS richiesto il 30/11/2026, sollecitato il 04/12/2026, rientro CDS vuoto; CF della pratica vuoto in CRM.",
+   "da_decidere": "Ricontattare l'azienda per ottenere il certificato di stipendio compilato; eventualmente completare il CF in anagrafica."
+  },
+  {
+   "id": "1a24197bd93e7b8f",
+   "data_invio": "2026-12-04T15:06:32Z",
+   "ricevuta": "04/12/2026 ore 15:30",
+   "azienda": "Rekeep s.p.a – Ufficio cessioni del quinto",
+   "mittente": "rapporticonenti@pec.rekeep.com",
+   "rif": "Contratto 292272",
+   "oggetto": "Fw: Fw: RICHIESTA COPIA DELLA BUSTA PAGA DELLA 14 ESIMA MENSILITA' DELLA DIPENDENTE [cliente]",
+   "inviato": "Solo testo, nessun PDF: non fornisce il cedolino né compila CDS; l'attestato di servizio va scaricato dal dipendente dal portale aziendale; usa un proprio benestare, niente delega.",
+   "stato_crm": "Caricata Stato 10 / In Istruttoria.",
+   "da_decidere": "Chiedere al cliente il cedolino della 14ª e l'attestato di servizio dal portale aziendale; valutare l'impatto su istruttoria e notifica (benestare dell'azienda, niente delega)."
+  },
+  {
+   "id": "1a24197c678fd5cb",
+   "data_invio": "2026-12-04T15:06:35Z",
+   "ricevuta": "04/12/2026 ore 15:06",
+   "azienda": "IFIS NPL SERVICING S.P.A.",
+   "mittente": "ordinanzadiassegnazione@bancaifis.legalmail.it",
+   "rif": "Contratto 291869",
+   "oggetto": "RICHEISTA CONTEGGIO DI ESTINZIONE [cliente]",
+   "inviato": "Risposta alla nostra richiesta del 02/12/2026 di conteggio di estinzione, con un PDF del conteggio saldi; non è un CDS né un benestare.",
+   "stato_crm": "Deliberata Stato 30 / Notificata.",
+   "da_decidere": "Verificare il conteggio di estinzione IFIS e caricarlo in pratica o inoltrarlo per l'estinzione."
   }
  ]
 }
